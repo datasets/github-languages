@@ -1,0 +1,436 @@
+{
+  "name": "github-languages",
+  "title": "GitHub Languages with File Extensions and Colors",
+  "description": "One in eight of the file extensions GitHub knows belongs to more than one language: .inc is shared by 12. All 869 programming, markup, data and prose languages GitHub recognizes, with extensions, colors and aliases, as of December 2026.",
+  "status": "monitored",
+  "keywords": [
+    "github languages",
+    "programming language colors",
+    "github language colors",
+    "file extensions",
+    "programming languages list",
+    "file extension to language",
+    "linguist",
+    "languages.yml",
+    "syntax highlighting"
+  ],
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/github-linguist/linguist/blob/main/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitHub Linguist: languages.yml",
+      "path": "https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 270,
+    "gate": {
+      "resources": {
+        "data/languages.csv": {
+          "minRows": 800,
+          "key": [
+            "language"
+          ]
+        },
+        "data/extensions.csv": {
+          "minRows": 1600,
+          "key": [
+            "extension",
+            "language"
+          ]
+        },
+        "data/language-colors.csv": {
+          "minRows": 650,
+          "key": [
+            "language"
+          ]
+        },
+        "data/filenames.csv": {
+          "minRows": 380,
+          "key": [
+            "filename",
+            "language"
+          ]
+        },
+        "data/aliases.csv": {
+          "minRows": 400,
+          "key": [
+            "alias"
+          ]
+        },
+        "data/most-shared-extensions.csv": {
+          "minRows": 3,
+          "key": [
+            "extension"
+          ],
+          "maxKeyLoss": 1,
+          "minRatio": 0.2
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "languages",
+      "path": "data/languages.csv",
+      "title": "Languages",
+      "description": "One row per language GitHub recognizes",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Name of the language, as GitHub shows it"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "programming, markup, data or prose. Only programming and markup languages count in a repository's language bar by default"
+          },
+          {
+            "name": "color",
+            "type": "string",
+            "description": "The language's color on GitHub, as #RRGGBB. Empty if it has none"
+          },
+          {
+            "name": "color_family",
+            "type": "string",
+            "description": "Our grouping of the color into nine families by hue; the rule is in the README. Empty if there is no color"
+          },
+          {
+            "name": "parent_language",
+            "type": "string",
+            "description": "Language whose total this one is counted under in GitHub's statistics. Empty if it is counted under its own name"
+          },
+          {
+            "name": "primary_extension",
+            "type": "string",
+            "description": "The extension the source lists first. Empty if the language is recognized only by file name or by other means"
+          },
+          {
+            "name": "extension_count",
+            "type": "integer",
+            "description": "Number of file extensions listed for the language"
+          },
+          {
+            "name": "extensions",
+            "type": "string",
+            "description": "All its file extensions, separated by spaces, the primary one first. One per row in extensions.csv"
+          },
+          {
+            "name": "language_id",
+            "type": "integer",
+            "description": "GitHub's own number for the language. 0 is a real value (1C Enterprise)"
+          }
+        ],
+        "primaryKey": [
+          "language"
+        ]
+      }
+    },
+    {
+      "name": "extensions",
+      "path": "data/extensions.csv",
+      "title": "File extensions",
+      "description": "One row for each extension of each language",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "extension",
+            "type": "string",
+            "description": "File extension with its dot, in the source's own upper or lower case"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language it can belong to"
+          },
+          {
+            "name": "is_primary",
+            "type": "boolean",
+            "description": "true if it is the language's primary extension"
+          },
+          {
+            "name": "languages_sharing",
+            "type": "integer",
+            "description": "How many languages list this extension; 1 means it points to a single language"
+          }
+        ],
+        "primaryKey": [
+          "extension",
+          "language"
+        ]
+      }
+    },
+    {
+      "name": "most-shared-extensions",
+      "path": "data/most-shared-extensions.csv",
+      "title": "Most shared file extensions",
+      "description": "The extensions that belong to the most languages, with their languages. Drawn in the first chart; extensions.csv has the rest",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "extension",
+            "type": "string",
+            "description": "File extension with its dot"
+          },
+          {
+            "name": "language_count",
+            "type": "integer",
+            "description": "Number of languages that list it"
+          },
+          {
+            "name": "languages",
+            "type": "string",
+            "description": "Those languages, separated by semicolons"
+          }
+        ],
+        "primaryKey": [
+          "extension"
+        ]
+      }
+    },
+    {
+      "name": "language-colors",
+      "path": "data/language-colors.csv",
+      "title": "Language colors by family",
+      "description": "Languages that have a color, grouped by hue and sorted from dark to light. Drawn in the second chart",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "color_family",
+            "type": "string",
+            "description": "Our grouping of the color by hue; the rule is in the README"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Name of the language"
+          },
+          {
+            "name": "color",
+            "type": "string",
+            "description": "Its color on GitHub, as #RRGGBB"
+          },
+          {
+            "name": "stripe_start",
+            "type": "integer",
+            "description": "Where the language's stripe starts in the chart: its place in the family, counted from 0"
+          },
+          {
+            "name": "stripe_end",
+            "type": "integer",
+            "description": "Where the stripe ends: its place in the family, counted from 1"
+          }
+        ],
+        "primaryKey": [
+          "language"
+        ]
+      }
+    },
+    {
+      "name": "filenames",
+      "path": "data/filenames.csv",
+      "title": "File names",
+      "description": "Whole file names that identify a language, such as Dockerfile",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "filename",
+            "type": "string",
+            "description": "File name, in the source's own upper or lower case"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language it can belong to"
+          }
+        ],
+        "primaryKey": [
+          "filename",
+          "language"
+        ]
+      }
+    },
+    {
+      "name": "aliases",
+      "path": "data/aliases.csv",
+      "title": "Aliases",
+      "description": "Other names GitHub accepts for a language, for example after the three backticks that open a code block",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "alias",
+            "type": "string",
+            "description": "Other name for the language"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language it stands for"
+          }
+        ],
+        "primaryKey": [
+          "alias"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-shared-extensions",
+      "title": "The file extension .inc is shared by 12 languages, more than any other",
+      "description": "File extensions that GitHub lists under 5 or more languages, as of December 2026. .inc can be Assembly, BitBake and C++, among others; next come .bas and .m, with 7. In all, 181 of 1,520 extensions belong to more than one language, so the extension alone does not say which it is.",
+      "resourceName": "most-shared-extensions",
+      "specType": "plot",
+      "spec": {
+        "height": 296,
+        "marginLeft": 60,
+        "x": {
+          "label": "Languages that use the extension",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            14
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "language_count",
+            "y": "extension",
+            "fill": "#111827",
+            "sort": "language_count"
+          },
+          {
+            "type": "text",
+            "x": "language_count",
+            "y": "extension",
+            "text": "language_count",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    },
+    {
+      "name": "color-families",
+      "title": "Blue is the most common language color on GitHub: 198 of 726 languages have a shade of it",
+      "description": "Every language that has a color on GitHub, as of December 2026. Each stripe is one language in its own color, dark to light, sorted into nine families by hue. Blue leads with 198, then green with 102. The other 143 languages have no color.",
+      "resourceName": "language-colors",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 145,
+        "x": {
+          "label": "Number of languages",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            230
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Blue",
+            "Green",
+            "Red",
+            "Orange and brown",
+            "Teal",
+            "Shades of gray",
+            "Purple",
+            "Pink",
+            "Yellow"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x1": "stripe_start",
+            "x2": "stripe_end",
+            "y": "color_family",
+            "fill": "color",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "x": "count",
+            "y": "family",
+            "text": "label",
+            "dx": 6,
+            "textAnchor": "start",
+            "staticData": [
+              {
+                "family": "Blue",
+                "count": 198,
+                "label": "198"
+              },
+              {
+                "family": "Green",
+                "count": 102,
+                "label": "102"
+              },
+              {
+                "family": "Red",
+                "count": 95,
+                "label": "95"
+              },
+              {
+                "family": "Orange and brown",
+                "count": 87,
+                "label": "87"
+              },
+              {
+                "family": "Teal",
+                "count": 62,
+                "label": "62"
+              },
+              {
+                "family": "Shades of gray",
+                "count": 49,
+                "label": "49"
+              },
+              {
+                "family": "Purple",
+                "count": 48,
+                "label": "48"
+              },
+              {
+                "family": "Pink",
+                "count": 44,
+                "label": "44"
+              },
+              {
+                "family": "Yellow",
+                "count": 41,
+                "label": "41"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "version": "9.8.2",
+  "versionDate": "2026-12-09"
+}

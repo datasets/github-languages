@@ -1,0 +1,727 @@
+color_family,language,color,stripe_start,stripe_end
+Blue,Terra,#00004c,0,1
+Blue,CWeb,#00007a,1,2
+Blue,Lua,#000080,2,3
+Blue,WebAssembly,#04133b,3,4
+Blue,CodeQL,#140f46,4,5
+Blue,GAP,#0000cc,5,6
+Blue,IGOR Pro,#0000cc,6,7
+Blue,Clue,#0009b5,7,8
+Blue,Raku,#0000fb,8,9
+Blue,PowerShell,#012456,9,10
+Blue,Bluespec,#12223c,10,11
+Blue,Bluespec BH,#12223c,11,12
+Blue,PDDL,#0d00ff,12,13
+Blue,Modula-2,#10253f,13,14
+Blue,Fantom,#14253c,14,15
+Blue,ECLiPSe,#001d9d,15,16
+Blue,GEDCOM,#003058,16,17
+Blue,Prisma,#0c344b,17,18
+Blue,Xtend,#24255d,18,19
+Blue,NMODL,#00356B,19,20
+Blue,Nasal,#1d2c4e,20,21
+Blue,DataWeave,#003a52,21,22
+Blue,FreeBASIC,#141AC9,22,23
+Blue,ROS Interface,#22314e,23,24
+Blue,AutoIt,#1C3552,24,25
+Blue,Mathematical Programming System,#0530ad,25,26
+Blue,Less,#1d365d,26,27
+Blue,Puppet,#302B6D,27,28
+Blue,Maple,#00476d,28,29
+Blue,4D,#004289,29,30
+Blue,Slice,#003fa2,30,31
+Blue,Modula-3,#223388,31,32
+Blue,Apollo Guidance Computer,#0B3D91,32,33
+Blue,Procfile,#3B2F63,33,34
+Blue,BBC BASIC,#004499,34,35
+Blue,Markdown,#083fa1,35,36
+Blue,q,#0040cd,36,37
+Blue,SPARQL,#0C4597,37,38
+Blue,STL,#373b5e,38,39
+Blue,JSONLD,#0c479c,39,40
+Blue,mupad,#244963,40,41
+Blue,Pike,#005390,41,42
+Blue,CSON,#244776,42,43
+Blue,CoffeeScript,#244776,43,44
+Blue,Literate CoffeeScript,#244776,44,45
+Blue,Nemerle,#3d3c6e,45,46
+Blue,Avro IDL,#0040FF,46,47
+Blue,FreeMarker,#0050b2,47,48
+Blue,PEG.js,#234d6b,48,49
+Blue,Koka,#215166,49,50
+Blue,Alpine Abuild,#0D597F,50,51
+Blue,HTTP,#005C9C,51,52
+Blue,Inno Setup,#264b99,52,53
+Blue,CQL,#006091,53,54
+Blue,IL Assembly,#512BD4,54,55
+Blue,Motorola 68K Assembly,#005daa,55,56
+Blue,HTML+Razor,#512be4,56,57
+Blue,LiveCode Script,#0c5ba5,57,58
+Blue,XML,#0060ac,58,59
+Blue,XML Property List,#0060ac,59,60
+Blue,Agda,#315665,60,61
+Blue,Literate Agda,#315665,61,62
+Blue,KiCad Layout,#2f4aab,62,63
+Blue,KiCad Legacy Layout,#2f4aab,63,64
+Blue,KiCad Schematic,#2f4aab,64,65
+Blue,Silverstripe Templates,#005AE1,65,66
+Blue,GDScript,#355570,66,67
+Blue,Godot Resource,#355570,67,68
+Blue,Aleo,#154BF9,68,69
+Blue,ObjectScript,#424893,69,70
+Blue,Scheme,#1e4aec,70,71
+Blue,Stata,#1a5f91,71,72
+Blue,XQuery,#5232e7,72,73
+Blue,Jsonnet,#0064bd,73,74
+Blue,WGSL,#1a5e9a,74,75
+Blue,Fortran,#4d41b1,75,76
+Blue,Fortran Free Form,#4d41b1,76,77
+Blue,Device Modeling Language,#0068B5,77,78
+Blue,pkg-config,#2b5e82,78,79
+Blue,Logtalk,#295b9a,79,80
+Blue,Java Properties,#2A6277,80,81
+Blue,Java Server Pages,#2A6277,81,82
+Blue,Java Template Engine,#2A6277,82,83
+Blue,Ring,#2D54CB,83,84
+Blue,Harbour,#0e60e3,84,85
+Blue,SysML,#3F51B5,85,86
+Blue,EasyCrypt,#2a5db0,86,87
+Blue,HAProxy,#106da9,87,88
+Blue,Record Jar,#0673ba,88,89
+Blue,PL/I,#0f62fe,89,90
+Blue,Racket,#3c5caa,90,91
+Blue,mIRC Script,#3d57c3,91,92
+Blue,TXL,#0178b8,92,93
+Blue,BuildStream,#006bff,93,94
+Blue,Self,#0579aa,94,95
+Blue,PLpgSQL,#336790,95,96
+Blue,Xonsh,#285EEF,96,97
+Blue,ISPC,#2D68B1,97,98
+Blue,HTML+PHP,#4f5d95,98,99
+Blue,PHP,#4F5D95,99,100
+Blue,Clarity,#5546ff,100,101
+Blue,C3,#2563eb,101,102
+Blue,MetaPost,#2b6cb0,102,103
+Blue,Classic ASP,#6a40fd,103,104
+Blue,Eiffel,#4d6977,104,105
+Blue,Grace,#615f8b,105,106
+Blue,LigoLANG,#0e74ff,106,107
+Blue,Python,#3572A5,107,108
+Blue,Python console,#3572A5,108,109
+Blue,Python traceback,#3572A5,109,110
+Blue,Bikeshed,#5562ac,110,111
+Blue,WebAssembly Interface Type,#6250e7,111,112
+Blue,Slash,#007eff,112,113
+Blue,Lean,#3d6ac9,113,114
+Blue,PureBasic,#5a6986,114,115
+Blue,ArkTS,#0080ff,115,116
+Blue,JSON5,#267CB9,116,117
+Blue,ImHex Pattern Language,#3a6be0,117,118
+Blue,Glimmer TS,#3178c6,118,119
+Blue,TSX,#3178c6,119,120
+Blue,TypeScript,#3178c6,120,121
+Blue,MeTTa,#6a5acd,121,122
+Blue,Lark,#2980B9,122,123
+Blue,PicoLisp,#6067af,123,124
+Blue,Slint,#2379F4,124,125
+Blue,C#,#7355dd,125,126
+Blue,CAP CDS,#0092d1,126,127
+Blue,Compact,#3d6bfc,127,128
+Blue,WESL,#0391e3,128,129
+Blue,KerML,#5C6BC0,129,130
+Blue,MQL5,#4A76B8,130,131
+Blue,X10,#4B6BEF,131,132
+Blue,Processing,#0096D8,132,133
+Blue,Web Ontology Language,#5b70bd,133,134
+Blue,D2,#526ee8,134,135
+Blue,R,#198CE7,135,136
+Blue,RMarkdown,#198ce7,136,137
+Blue,Sweave,#198ce7,137,138
+Blue,Clean,#3F85AF,138,139
+Blue,Blueprint,#3584E4,139,140
+Blue,Objective-C++,#6866fb,140,141
+Blue,Graphviz (DOT),#2596be,141,142
+Blue,GLSL,#5686a5,142,143
+Blue,Luau,#00A2FF,143,144
+Blue,GDShader,#478CBF,144,145
+Blue,V,#4f87c4,145,146
+Blue,Velocity Template Language,#507cff,146,147
+Blue,NetLinx,#0aa0ff,147,148
+Blue,MiniZinc,#06a9e6,148,149
+Blue,Sail,#259dd5,149,150
+Blue,NetLinx+ERB,#747faa,150,151
+Blue,KFramework,#4195c5,151,152
+Blue,Groovy,#4298b8,152,153
+Blue,Groovy Server Pages,#4298b8,153,154
+Blue,RAScript,#2C97FA,154,155
+Blue,CUE,#5886E1,155,156
+Blue,kvlang,#1da6e0,156,157
+Blue,Objective-C,#438eff,157,158
+Blue,BibTeX,#778899,158,159
+Blue,VBA,#867db1,159,160
+Blue,Cylc,#00b3fd,160,161
+Blue,wisp,#7582D1,161,162
+Blue,Bicep,#519aba,162,163
+Blue,Verse,#518ef8,163,164
+Blue,Tolk,#30A1F5,164,165
+Blue,AutoHotkey,#6594b9,165,166
+Blue,Bend,#8b83b5,166,167
+Blue,Hy,#7790B2,167,168
+Blue,Nix,#7e7eff,168,169
+Blue,EdgeQL,#31A7FF,169,170
+Blue,KerboScript,#41adf0,170,171
+Blue,Fancy,#7b9db4,171,172
+Blue,AsciiDoc,#73a0c5,172,173
+Blue,MQL4,#62A8D6,173,174
+Blue,lsFusion,#2DC1F7,174,175
+Blue,NumPy,#9C8AF9,175,176
+Blue,Tact,#48b5ff,176,177
+Blue,Marko,#42bff2,177,178
+Blue,Odin,#60AFFE,178,179
+Blue,B (Formal Method),#8aa8c5,179,180
+Blue,Liquid,#67b8de,180,181
+Blue,NewLisp,#87AED7,181,182
+Blue,Artistic Style Configuration,#8ea8ff,182,183
+Blue,nesC,#94B0C7,183,184
+Blue,ImageJ Macro,#99AAFF,184,185
+Blue,VHDL,#adb2cb,185,186
+Blue,Verilog,#b2b7f8,186,187
+Blue,FLUX,#88ccff,187,188
+Blue,ANTLR,#9DC3FF,188,189
+Blue,RAML,#77d9fb,189,190
+Blue,Simple File Verification,#C9BFED,190,191
+Blue,Omgrofl,#cabbff,191,192
+Blue,Toit,#c2c9fb,192,193
+Blue,BIRD2,#b6d7e4,193,194
+Blue,UrWeb,#ccccee,194,195
+Blue,Cirru,#ccccff,195,196
+Blue,AGS Script,#B9D9FF,196,197
+Blue,MTML,#b7e1f4,197,198
+Green,KRL,#28430A,0,1
+Green,NCL,#28431f,1,2
+Green,LLVM,#185619,2,3
+Green,Meson,#007800,3,4
+Green,Vim9 Script,#007030,4,5
+Green,FIRRTL,#2f632f,5,6
+Green,TeX,#3D6117,6,7
+Green,Visual Basic 6.0,#2c6353,7,8
+Green,Gno,#226c57,8,9
+Green,CSV,#237346,9,10
+Green,TSV,#237346,10,11
+Green,Option List,#476732,11,12
+Green,2-Dimensional Array,#38761D,12,13
+Green,Easybuild,#069406,13,14
+Green,Regular Expression,#009a00,14,15
+Green,Nit,#009917,15,16
+Green,Makefile,#427819,16,17
+Green,ChucK,#3f8000,17,18
+Green,Yacc,#4B6C4B,18,19
+Green,Nginx,#009639,19,20
+Green,CLIPS,#00A300,20,21
+Green,Cedar,#51732F,21,22
+Green,DM,#447265,22,23
+Green,Nunjucks,#3d8137,23,24
+Green,SRecode Template,#348a34,24,25
+Green,Rebol,#358a5b,25,26
+Green,Berry,#15A13C,26,27
+Green,Vim Help File,#199f4b,27,28
+Green,Vim Snippet,#199f4b,28,29
+Green,Vim script,#199f4b,29,30
+Green,Mint,#02b046,30,31
+Green,Nushell,#4E9906,31,32
+Green,APL,#5A8164,32,33
+Green,Qt Script,#00b841,33,34
+Green,KakouneScript,#6f8042,34,35
+Green,hoon,#00b171,35,36
+Green,Veryl,#27a357,36,37
+Green,Xmake,#22a079,37,38
+Green,Snakemake,#419179,38,39
+Green,HLASM,#2ba84a,39,40
+Green,QML,#44a51c,40,41
+Green,LSL,#3d9970,41,42
+Green,LLVM TableGen,#6E8B3D,42,43
+Green,Jest Snapshot,#15c213,43,44
+Green,Caddyfile,#22b638,44,45
+Green,Pkl,#6b9543,45,46
+Green,ATS,#1ac620,46,47
+Green,fish,#4aae47,47,48
+Green,StringTemplate,#3fb34f,48,49
+Green,Common Lisp,#3fb68b,49,50
+Green,Game Maker Language,#71b417,50,51
+Green,Vue,#41b883,51,52
+Green,POV-Ray SDL,#6bac65,52,53
+Green,Elvish,#55BB55,53,54
+Green,Elvish Transcript,#55BB55,54,55
+Green,Quartus Simulation IP,#58C42E,55,56
+Green,RPGLE,#2BDE21,56,57
+Green,Alloy,#64C800,57,58
+Green,Tree-sitter Query,#8ea64c,58,59
+Green,OverPy,#78b355,59,60
+Green,sed,#64b970,60,61
+Green,JetBrains MPS,#21D789,61,62
+Green,SugarSS,#2fcc9f,62,63
+Green,Org,#77aa99,63,64
+Green,CameLIGO,#3be133,64,65
+Green,Cadence,#00ef8b,65,66
+Green,Xojo,#81bd41,66,67
+Green,JSONiq,#40d47e,67,68
+Green,Sway,#00F58C,68,69
+Green,Ada,#02f88c,69,70
+Green,OpenEdge ABL,#5ce600,70,71
+Green,TI Program,#A0AA87,71,72
+Green,Chapel,#8dc63f,72,73
+Green,AIDL,#34EB6B,73,74
+Green,Augeas,#9CC134,74,75
+Green,BlitzBasic,#00FFAE,75,76
+Green,Vespa Schema Definition,#61D790,76,77
+Green,Starlark,#76d275,77,78
+Green,XC,#99DA07,78,79
+Green,Answer Set Programming,#A9CC29,79,80
+Green,GtkRC,#7fe719,80,81
+Green,LilyPond,#9ccc7c,81,82
+Green,Shell,#89e051,82,83
+Green,OASv2-json,#85ea2d,83,84
+Green,OASv2-yaml,#85ea2d,84,85
+Green,OASv3-json,#85ea2d,85,86
+Green,OASv3-yaml,#85ea2d,86,87
+Green,OpenAPI Specification v2,#85ea2d,87,88
+Green,OpenAPI Specification v3,#85ea2d,88,89
+Green,Component Pascal,#B0CE4E,89,90
+Green,DirectX 3D File,#aace60,90,91
+Green,HLSL,#aace60,91,92
+Green,Singularity,#64E6AD,92,93
+Green,Darcs Patch,#8eff23,93,94
+Green,OMNeT++ MSG,#a0e0a0,94,95
+Green,KoLmafia ASH,#B9D9B9,95,96
+Green,Batchfile,#C1F12E,96,97
+Green,OverpassQL,#cce2aa,97,98
+Green,BBCode,#CAFF42,98,99
+Green,SystemVerilog,#DAE1C2,99,100
+Green,AMPL,#E6EFBB,100,101
+Green,Leo,#C4FFC2,101,102
+Red,YARA,#220000,0,1
+Red,Adblock Filter List,#800000,1,2
+Red,Squirrel,#800000,2,3
+Red,Nearley,#990000,3,4
+Red,SubRip Text,#9e0101,4,5
+Red,Gemfile.lock,#701516,5,6
+Red,HTML+ERB,#701516,6,7
+Red,RBS,#701516,7,8
+Red,RDoc,#701516,8,9
+Red,Ruby,#701516,9,10
+Red,Idris,#b30000,10,11
+Red,Stan,#b2011d,11,12
+Red,F*,#572e30,12,13
+Red,Pan,#cc0000,13,14
+Red,Genshi,#951531,14,15
+Red,TL-Verilog,#C40023,15,16
+Red,Promela,#de0000,16,17
+Red,Quake,#882233,17,18
+Red,ActionScript,#882B0F,18,19
+Red,Gerber Image,#d20b00,19,20
+Red,Scilab,#ca0f21,20,21
+Red,Red,#f50000,21,22
+Red,Scaml,#bd181a,22,23
+Red,JCL,#d90e09,23,24
+Red,REXX,#d90e09,24,25
+Red,Wolfram Language,#dd1100,25,26
+Red,Asymptote,#ff0000,26,27
+Red,BASIC,#ff0000,27,28
+Red,Grammatical Framework,#ff0000,28,29
+Red,Witcher Script,#ff0000,29,30
+Red,Kaitai Struct,#773b37,30,31
+Red,YAML,#cb171e,31,32
+Red,Jinja,#a52a22,32,33
+Red,JASS,#FF0303,33,34
+Red,Turing,#cf142b,34,35
+Red,Bison,#6A463F,35,36
+Red,Adobe Font Metrics,#fa0f00,36,37
+Red,Cap'n Proto,#c42727,37,38
+Red,ApacheConf,#d12127,38,39
+Red,Thrift,#D12127,39,40
+Red,Wollok,#a23738,40,41
+Red,MiniYAML,#ff1111,41,42
+Red,Modelica,#de1d31,42,43
+Red,Pyret,#ee1e10,43,44
+Red,Common Workflow Language,#B5314C,44,45
+Red,Scala,#c22d40,45,46
+Red,PostScript,#da291c,46,47
+Red,mcfunction,#E22837,47,48
+Red,NPM Config,#cb3837,48,49
+Red,ABAP,#E8274B,49,50
+Red,PostCSS,#dc3a0c,50,51
+Red,vCard,#ee2647,51,52
+Red,CMake,#DA3434,52,53
+Red,SAS,#B34936,53,54
+Red,UnrealScript,#a54c4d,54,55
+Red,FlatBuffers,#ed284a,55,56
+Red,OpenCL,#ed2e2d,56,57
+Red,Smithy,#c44536,57,58
+Red,Mercury,#ff2b2b,58,59
+Red,RouterOS Script,#DE3941,59,60
+Red,SmPL,#c94949,60,61
+Red,Svelte,#ff3e00,61,62
+Red,Flix,#d44a45,62,63
+Red,HTML,#e34c26,63,64
+Red,Redscript,#f44336,64,65
+Red,Pug,#a86454,65,66
+Red,D,#ba595e,66,67
+Red,Praat,#c8506d,67,68
+Red,TextGrid,#c8506d,68,69
+Red,Git Attributes,#F44D27,69,70
+Red,Git Commit,#F44D27,70,71
+Red,Git Config,#F44D27,71,72
+Red,Git Revision List,#F44D27,72,73
+Red,Mojo,#ff4c1f,73,74
+Red,Swift,#F05138,74,75
+Red,Clojure,#db5855,75,76
+Red,ReScript,#ed5051,76,77
+Red,Cairo,#ff4a48,77,78
+Red,Cairo Zero,#ff4a48,78,79
+Red,Lobster,#f95428,79,80
+Red,Standard ML,#dc566d,80,81
+Red,Blade,#f7523f,81,82
+Red,iCalendar,#ec564c,82,83
+Red,Pep8,#C76F5B,83,84
+Red,Reason,#ff5847,84,85
+Red,ReasonLIGO,#ff5847,85,86
+Red,Wikitext,#fc5757,86,87
+Red,Stylus,#ff6347,87,88
+Red,B,#da7666,88,89
+Red,NetLogo,#ff6375,89,90
+Red,Glimmer JS,#F5835F,90,91
+Red,Ren'Py,#ff7f7f,91,92
+Red,Pact,#F7A8B8,92,93
+Red,KDL,#ffb3b3,93,94
+Red,PigLatin,#fcd7de,94,95
+Orange and brown,Forth,#341708,0,1
+Orange and brown,LFE,#4C3023,1,2
+Orange and brown,Unified Parallel C,#4e3617,2,3
+Orange and brown,RON,#a62c00,3,4
+Orange and brown,Assembly,#6E4C13,4,5
+Orange and brown,Dune,#89421e,5,6
+Orange and brown,Yul,#794932,6,7
+Orange and brown,Mustache,#724b3b,7,8
+Orange and brown,TOML,#9c4221,8,9
+Orange and brown,METAFONT,#8a4a2b,9,10
+Orange and brown,Jasmin,#d03600,10,11
+Orange and brown,Ragel,#9d5200,11,12
+Orange and brown,Golo,#88562A,12,13
+Orange and brown,IDL,#a3522f,13,14
+Orange and brown,Monkey C,#8D6747,14,15
+Orange and brown,Hare,#9d7424,15,16
+Orange and brown,Solidity,#AA6746,16,17
+Orange and brown,Jupyter Notebook,#DA5B0B,17,18
+Orange and brown,BlitzMax,#cd6400,18,19
+Orange and brown,JAR Manifest,#b07219,19,20
+Orange and brown,Java,#b07219,20,21
+Orange and brown,Ballerina,#FF5000,21,22
+Orange and brown,Cooklang,#E15A29,22,23
+Orange and brown,Astro,#ff5a03,23,24
+Orange and brown,Faust,#c37240,24,25
+Orange and brown,Valve Data Format,#f26025,25,26
+Orange and brown,MATLAB,#e16737,26,27
+Orange and brown,FPP,#d37327,27,28
+Orange and brown,DataFlex,#ff5f1f,28,29
+Orange and brown,Zimpl,#d67711,29,30
+Orange and brown,EQ,#a78649,30,31
+Orange and brown,GSC,#FF6800,31,32
+Orange and brown,Haxe,#df7900,32,33
+Orange and brown,Gemini,#ff6900,33,34
+Orange and brown,Jai,#ab8b4b,34,35
+Orange and brown,Zmodel,#ff7100,35,36
+Orange and brown,OCaml,#ef7a08,36,37
+Orange and brown,Pro*C,#bb8368,37,38
+Orange and brown,Power Query,#d38e0d,38,39
+Orange and brown,Euphoria,#FF790B,39,40
+Orange and brown,Altium Designer,#A89663,40,41
+Orange and brown,Mask,#f97732,41,42
+Orange and brown,SQL,#e38c00,42,43
+Orange and brown,SQLPL,#e38c00,43,44
+Orange and brown,TSQL,#e38c00,44,45
+Orange and brown,Jac,#FC792D,45,46
+Orange and brown,Ecmarkup,#eb8131,46,47
+Orange and brown,Clarion,#db901e,47,48
+Orange and brown,HXML,#f68712,48,49
+Orange and brown,Handlebars,#f7931e,49,50
+Orange and brown,Genie,#fb855d,50,51
+Orange and brown,Skript,#FF9800,51,52
+Orange and brown,SVG,#ff9900,52,53
+Orange and brown,Zig,#ec915c,53,54
+Orange and brown,GAMS,#f49a22,54,55
+Orange and brown,Ceylon,#dfa535,55,56
+Orange and brown,SourcePawn,#f69e1d,56,57
+Orange and brown,Dogescript,#cca760,57,58
+Orange and brown,Cloud Firestore Security Rules,#FFA000,58,59
+Orange and brown,env-spec,#f59956,59,60
+Orange and brown,Glyph,#c1ac7f,60,61
+Orange and brown,COLLADA,#F1A42B,61,62
+Orange and brown,Max,#c4a79c,62,63
+Orange and brown,Latte,#f2a542,63,64
+Orange and brown,Rust,#dea584,64,65
+Orange and brown,Skip,#dea584,65,66
+Orange and brown,Rhai,#FBA63B,66,67
+Orange and brown,Bru,#F4AA41,67,68
+Orange and brown,Rocq Prover,#d0b68c,68,69
+Orange and brown,Pawn,#dbb284,69,70
+Orange and brown,Motoko,#fbb03b,70,71
+Orange and brown,MDX,#fcb32c,71,72
+Orange and brown,PlantUML,#fbbd16,72,73
+Orange and brown,Oz,#fab738,73,74
+Orange and brown,Smarty,#f0c040,74,75
+Orange and brown,Whiley,#d5c397,75,76
+Orange and brown,GAML,#FFC766,76,77
+Orange and brown,Tcl,#e4cc98,77,78
+Orange and brown,Survex data,#ffcc99,78,79
+Orange and brown,crontab,#ead7ac,79,80
+Orange and brown,GCC Machine Description,#FFCFAB,80,81
+Orange and brown,Roff,#ecdebe,81,82
+Orange and brown,Roff Manpage,#ecdebe,82,83
+Orange and brown,Rez,#FFDAB3,83,84
+Orange and brown,FIGlet Font,#FFDDBB,84,85
+Orange and brown,Textile,#ffe7ac,85,86
+Orange and brown,Fennel,#fff3d7,86,87
+Teal,Gradle,#02303a,0,1
+Teal,Gradle Kotlin DSL,#02303a,1,2
+Teal,OMNeT++ NED,#08607c,2,3
+Teal,ZAP,#0d665e,3,4
+Teal,QuickBASIC,#008080,4,5
+Teal,BQN,#2b7067,5,6
+Teal,Cangjie,#00868B,6,7
+Teal,Ioke,#078193,7,8
+Teal,Janet,#0886a5,8,9
+Teal,VCL,#148AA8,9,10
+Teal,Zephir,#118f9e,10,11
+Teal,Closure Templates,#0d948f,11,12
+Teal,Hosts File,#308888,12,13
+Teal,Langium,#2c8c87,13,14
+Teal,Perl,#0298c3,14,15
+Teal,M3U,#179C7D,15,16
+Teal,MAXScript,#00a6a6,16,17
+Teal,Apex,#1797c0,17,18
+Teal,SIP,#4E8D83,18,19
+Teal,Typst,#239dad,19,20
+Teal,Dart,#00B4AB,20,21
+Teal,Teal,#00B1BC,21,22
+Teal,Go,#00ADD8,22,23
+Teal,Go Checksums,#00ADD8,23,24
+Teal,Go Module,#00ADD8,24,25
+Teal,Go Template,#00ADD8,25,26
+Teal,Go Workspace,#00ADD8,26,27
+Teal,LiveScript,#499886,27,28
+Teal,YASnippet,#32AB90,28,29
+Teal,ucode,#00b8d4,29,30
+Teal,AL,#3AA2B5,30,31
+Teal,RobotFramework,#00c0b5,31,32
+Teal,ZenScript,#00BCD1,32,33
+Teal,Nextflow,#0DC09D,33,34
+Teal,CLLE,#00C0C0,34,35
+Teal,BitBake,#00bce4,35,36
+Teal,Untyped Plutus Core,#36adbd,36,37
+Teal,mdsvex,#5f9ea0,37,38
+Teal,Slang,#1fbec9,38,39
+Teal,Frege,#00cafe,39,40
+Teal,Imba,#16cec6,40,41
+Teal,API Blueprint,#2ACCA8,41,42
+Teal,BrighterScript,#66AABB,42,43
+Teal,Propeller Spin,#7fa2a7,43,44
+Teal,Jison,#56b3cb,44,45
+Teal,Jison Lex,#56b3cb,45,46
+Teal,Cypher,#34c0eb,46,47
+Teal,Salt,#57bcad,47,48
+Teal,Elm,#60B5CC,48,49
+Teal,VBScript,#15dcdc,49,50
+Teal,B4X,#00e4ff,50,51
+Teal,KCL,#7ABABF,51,52
+Teal,MLIR,#5EC8DB,52,53
+Teal,Goose,#40E0D0,53,54
+Teal,templ,#66D0DD,54,55
+Teal,Windows Registry Entries,#52d5ff,55,56
+Teal,Edge,#0dffe0,56,57
+Teal,Earthly,#2af0ff,57,58
+Teal,WDL,#42f1f4,58,59
+Teal,J,#9EEDFF,59,60
+Teal,HOCON,#9ff8ee,60,61
+Teal,Macaulay2,#d8ffff,61,62
+Shades of gray,Ignore List,#000000,0,1
+Shades of gray,Crystal,#000100,1,2
+Shades of gray,Shen,#120F14,2,3
+Shades of gray,reStructuredText,#141414,3,4
+Shades of gray,NWScript,#111522,4,5
+Shades of gray,Csound,#1a1a1a,5,6
+Shades of gray,Csound Document,#1a1a1a,6,7
+Shades of gray,Csound Score,#1a1a1a,7,8
+Shades of gray,AppleScript,#101F1F,8,9
+Shades of gray,Volt,#1F1F1F,9,10
+Shades of gray,PureScript,#1D222D,10,11
+Shades of gray,Carbon,#222222,11,12
+Shades of gray,JSON,#292929,12,13
+Shades of gray,JSON with Comments,#292929,13,14
+Shades of gray,Brainfuck,#2F2530,14,15
+Shades of gray,ShaderLab,#222c37,15,16
+Shades of gray,Unity3D Asset,#222c37,16,17
+Shades of gray,Slim,#2b2b2b,17,18
+Shades of gray,Talon,#333333,18,19
+Shades of gray,Wren,#383838,19,20
+Shades of gray,xBase,#403a40,20,21
+Shades of gray,SQF,#3F3F3F,21,22
+Shades of gray,HIP,#4F3A4F,22,23
+Shades of gray,Cuda,#3A4E3A,23,24
+Shades of gray,Dockerfile,#384d54,24,25
+Shades of gray,Just,#384d54,25,26
+Shades of gray,Indent Profile,#54463a,26,27
+Shades of gray,MiniScript,#4B4A56,27,28
+Shades of gray,C,#555555,28,29
+Shades of gray,RUNOFF,#665a4e,29,30
+Shades of gray,Dylan,#6c616e,30,31
+Shades of gray,Circom,#707575,31,32
+Shades of gray,Mako,#7e858d,32,33
+Shades of gray,Hack,#878787,33,34
+Shades of gray,Gosu,#82937f,34,35
+Shades of gray,Open Policy Agent,#7d9199,35,36
+Shades of gray,Lasso,#999999,36,37
+Shades of gray,Boo,#d4bec1,37,38
+Shades of gray,ShellCheck Config,#cecfcb,38,39
+Shades of gray,Oxygene,#cdd0e3,39,40
+Shades of gray,AngelScript,#C7D7DC,40,41
+Shades of gray,Daslang,#d3d3d3,41,42
+Shades of gray,INI,#d1dbe0,42,43
+Shades of gray,PLSQL,#dad8d8,43,44
+Shades of gray,ALGOL,#D1E0DB,44,45
+Shades of gray,Click,#E4E6F3,45,46
+Shades of gray,Opal,#f7ede0,46,47
+Shades of gray,EditorConfig,#fff1f2,47,48
+Shades of gray,EmberScript,#FFF4F3,48,49
+Purple,nanorc,#2d004d,0,1
+Purple,HTML+ECR,#2e1052,1,2
+Purple,TLA,#4b0079,2,3
+Purple,Noir,#2f1f49,3,4
+Purple,Move,#4a137a,4,5
+Purple,Papyrus,#6600cc,5,6
+Purple,TSRX,#6f00ff,6,7
+Purple,Cabal Config,#483465,7,8
+Purple,TypeSpec,#4A3665,8,9
+Purple,Aiken,#640ff8,9,10
+Purple,Tor Config,#59316b,10,11
+Purple,LookML,#652B81,11,12
+Purple,ASP.NET,#9400ff,12,13
+Purple,Gentoo Ebuild,#9400ff,13,14
+Purple,Gentoo Eclass,#9400ff,14,15
+Purple,Brightscript,#662D91,15,16
+Purple,CSS,#663399,16,17
+Purple,Lambdapi,#8027a3,17,18
+Purple,Metal,#8f14e9,18,19
+Purple,Genero 4gl,#63408e,19,20
+Purple,Haskell,#5e5086,20,21
+Purple,Literate Haskell,#5e5086,21,22
+Purple,HTML+EEX,#6e4a7e,22,23
+Purple,Terraform Template,#7b42bb,23,24
+Purple,Roc,#7c38f5,24,25
+Purple,Uno,#9933cc,25,26
+Purple,Elixir,#8847B9,26,27
+Purple,AviSynth,#6C5D95,27,28
+Purple,P4,#7055b5,28,29
+Purple,Arc,#aa2afe,29,30
+Purple,1C Enterprise,#814CCC,30,31
+Purple,HCL,#844FBA,31,32
+Purple,Visual Basic .NET,#945db7,32,33
+Purple,Vyper,#9F4CF2,33,34
+Purple,F#,#b845fc,34,35
+Purple,BAML,#a855f7,35,36
+Purple,Julia,#a270ba,36,37
+Purple,Julia REPL,#a270ba,37,38
+Purple,Quint,#9d6ce5,38,39
+Purple,Vala,#a56de2,39,40
+Purple,Emacs Lisp,#c065db,40,41
+Purple,OpenQASM,#AA70FF,41,42
+Purple,Kotlin,#A97BFF,42,43
+Purple,Polar,#ae81ff,43,44
+Purple,Uiua,#c87dff,44,45
+Purple,G-code,#D08CF2,45,46
+Purple,Dhall,#dfafff,46,47
+Purple,Nickel,#E0C3FC,47,48
+Pink,Futhark,#5f021f,0,1
+Pink,Curry,#531242,1,2
+Pink,Gherkin,#5B2063,2,3
+Pink,Liquidsoap,#990066,3,4
+Pink,ECL,#8a1267,4,5
+Pink,Prolog,#74283c,5,6
+Pink,PowerBuilder,#8f0f8d,6,7
+Pink,Riot,#A71E49,7,8
+Pink,Rouge,#cc0088,8,9
+Pink,Ant Build System,#A9157E,9,10
+Pink,EJS,#a91e50,10,11
+Pink,Debian Package Control File,#D70751,11,12
+Pink,PogoScript,#d80074,12,13
+Pink,Io,#a9188d,13,14
+Pink,Jolie,#843179,14,15
+Pink,Awk,#c30e9b,15,16
+Pink,GraphQL,#e10098,16,17
+Pink,Beef,#a52f4e,17,18
+Pink,Boogie,#c80fa0,18,19
+Pink,Ecere Projects,#913960,19,20
+Pink,eC,#913960,20,21
+Pink,jq,#c7254e,21,22
+Pink,MoonBit,#b92381,22,23
+Pink,Vento,#ff0080,23,24
+Pink,Hurl,#FF0288,24,25
+Pink,Objective-J,#ff0c5a,25,26
+Pink,SpiceDB Schema,#a5318a,26,27
+Pink,SurrealQL,#ff00a0,27,28
+Pink,Sass,#a53b70,28,29
+Pink,Erlang,#B83998,29,30
+Pink,QuakeC,#975777,30,31
+Pink,Antlers,#ff269e,31,32
+Pink,Mermaid,#ff3670,32,33
+Pink,ColdFusion,#ed2cd6,33,34
+Pink,ColdFusion CFC,#ed2cd6,34,35
+Pink,AspectJ,#a957b0,35,36
+Pink,SCSS,#c6538c,36,37
+Pink,C++,#f34b7d,37,38
+Pink,MoonScript,#ff4585,38,39
+Pink,TextMate Properties,#df66e4,39,40
+Pink,ZIL,#dc75e5,40,41
+Pink,XSLT,#EB8CEB,41,42
+Pink,Gnuplot,#f0a9f0,42,43
+Pink,Gleam,#ffaff3,43,44
+Yellow,SuperCollider,#46390b,0,1
+Yellow,ABAP CDS,#555e25,1,2
+Yellow,Smalltalk,#596706,2,3
+Yellow,Factor,#636746,3,4
+Yellow,LOLCODE,#cc9900,4,5
+Yellow,Mirah,#c7a938,5,6
+Yellow,ooc,#b0b77e,6,7
+Yellow,Filebench WML,#F6B900,7,8
+Yellow,JFlex,#DBCA00,8,9
+Yellow,Lex,#DBCA00,9,10
+Yellow,Twig,#c1d026,10,11
+Yellow,Portugol,#f8bd00,11,12
+Yellow,E,#ccce35,12,13
+Yellow,Nim,#ffc200,13,14
+Yellow,TMDL,#f0c913,14,15
+Yellow,Parrot,#f3ca0a,15,16
+Yellow,Scenic,#fdc700,16,17
+Yellow,OpenSCAD,#e5cd45,17,18
+Yellow,Nu,#c9df40,18,19
+Yellow,HiveQL,#dce200,19,20
+Yellow,Fluent,#ffcc33,20,21
+Yellow,Genero per,#d8df39,21,22
+Yellow,Dotenv,#e5d559,22,23
+Yellow,LabVIEW,#fede06,23,24
+Yellow,Pip Requirements,#FFD343,24,25
+Yellow,Browserslist,#ffd539,25,26
+Yellow,Q#,#fed659,26,27
+Yellow,JavaScript,#f1e05a,27,28
+Yellow,JavaScript+ERB,#f1e05a,28,29
+Yellow,World of Warcraft Addon Data,#f7e43f,29,30
+Yellow,Cython,#fedf5b,30,31
+Yellow,Dafny,#FFEC25,31,32
+Yellow,DAX,#F7E17C,32,33
+Yellow,Pascal,#E3F171,33,34
+Yellow,Haml,#ece2a9,34,35
+Yellow,Isabelle,#FEFE00,35,36
+Yellow,Isabelle ROOT,#FEFE00,36,37
+Yellow,DenizenScript,#FBEE96,37,38
+Yellow,ARM Assembly,#eeeebb,38,39
+Yellow,HolyC,#ffefaf,39,40
+Yellow,Rascal,#fffaa0,40,41

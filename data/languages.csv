@@ -1,0 +1,870 @@
+language,type,color,color_family,parent_language,primary_extension,extension_count,extensions,language_id
+1C Enterprise,programming,#814CCC,Purple,,.bsl,2,.bsl .os,0
+2-Dimensional Array,data,#38761D,Green,,.2da,1,.2da,387204628
+4D,programming,#004289,Blue,,.4dm,1,.4dm,577529595
+ABAP,programming,#E8274B,Red,,.abap,1,.abap,1
+ABAP CDS,programming,#555e25,Yellow,,.asddls,1,.asddls,452681853
+ABNF,data,,,,.abnf,1,.abnf,429
+ActionScript,programming,#882B0F,Red,,.as,1,.as,10
+Ada,programming,#02f88c,Green,,.adb,3,.adb .ada .ads,11
+Adblock Filter List,data,#800000,Red,,.txt,1,.txt,884614762
+Adobe Font Metrics,data,#fa0f00,Red,,.afm,1,.afm,147198098
+Agda,programming,#315665,Blue,,.agda,1,.agda,12
+AGS Script,programming,#B9D9FF,Blue,,.asc,2,.asc .ash,2
+AIDL,programming,#34EB6B,Green,,.aidl,1,.aidl,451700185
+Aiken,programming,#640ff8,Purple,,.ak,1,.ak,899409497
+AL,programming,#3AA2B5,Teal,,.al,1,.al,658971832
+Aleo,programming,#154BF9,Blue,,.aleo,1,.aleo,566431048
+ALGOL,programming,#D1E0DB,Shades of gray,,.alg,1,.alg,79217948
+Alloy,programming,#64C800,Green,,.als,1,.als,13
+Alpine Abuild,programming,#0D597F,Blue,Shell,,0,,14
+Altium Designer,data,#A89663,Orange and brown,,.OutJob,4,.OutJob .PcbDoc .PrjPCB .SchDoc,187772328
+AMPL,programming,#E6EFBB,Green,,.ampl,2,.ampl .mod,3
+AngelScript,programming,#C7D7DC,Shades of gray,,.as,2,.as .angelscript,389477596
+Answer Set Programming,programming,#A9CC29,Green,,.lp,1,.lp,433009171
+Ant Build System,data,#A9157E,Pink,,,0,,15
+Antlers,markup,#ff269e,Pink,,.antlers.html,3,.antlers.html .antlers.php .antlers.xml,1067292663
+ANTLR,programming,#9DC3FF,Blue,,.g4,1,.g4,4
+ApacheConf,data,#d12127,Red,,.apacheconf,2,.apacheconf .vhost,16
+Apex,programming,#1797c0,Teal,,.cls,3,.cls .apex .trigger,17
+API Blueprint,markup,#2ACCA8,Teal,,.apib,1,.apib,5
+APL,programming,#5A8164,Green,,.apl,2,.apl .dyalog,6
+Apollo Guidance Computer,programming,#0B3D91,Blue,Assembly,.agc,1,.agc,18
+AppleScript,programming,#101F1F,Shades of gray,,.applescript,2,.applescript .scpt,19
+Arc,programming,#aa2afe,Purple,,.arc,1,.arc,20
+ArkTS,programming,#0080ff,Blue,,.ets,1,.ets,56341321
+ARM Assembly,programming,#eeeebb,Yellow,Assembly,.s,1,.s,97814729
+Artistic Style Configuration,data,#8ea8ff,Blue,,,0,,254551626
+AsciiDoc,prose,#73a0c5,Blue,,.asciidoc,3,.asciidoc .adoc .asc,22
+ASL,programming,,,,.asl,2,.asl .dsl,124996147
+ASN.1,data,,,,.asn,2,.asn .asn1,7
+ASP.NET,programming,#9400ff,Purple,,.asax,6,.asax .ascx .ashx .asmx .aspx .axd,564186416
+AspectJ,programming,#a957b0,Pink,,.aj,1,.aj,23
+Assembly,programming,#6E4C13,Orange and brown,,.asm,7,.asm .a51 .i .inc .nas .nasm .s,24
+Astro,markup,#ff5a03,Orange and brown,,.astro,1,.astro,578209015
+Asymptote,programming,#ff0000,Red,,.asy,1,.asy,591605007
+ATS,programming,#1ac620,Green,,.dats,3,.dats .hats .sats,9
+Augeas,programming,#9CC134,Green,,.aug,1,.aug,25
+AutoHotkey,programming,#6594b9,Blue,,.ahk,4,.ahk .ah1 .ah2 .ahkl,26
+AutoIt,programming,#1C3552,Blue,,.au3,1,.au3,27
+AviSynth,programming,#6C5D95,Purple,,.avs,2,.avs .avsi,781893374
+Avro IDL,data,#0040FF,Blue,,.avdl,1,.avdl,785497837
+Awk,programming,#c30e9b,Pink,,.awk,5,.awk .auk .gawk .mawk .nawk,28
+B,programming,#da7666,Red,,.b,1,.b,700792152
+B (Formal Method),programming,#8aa8c5,Blue,,.mch,1,.mch,993355937
+B4X,programming,#00e4ff,Teal,,.bas,1,.bas,96642275
+Ballerina,programming,#FF5000,Orange and brown,,.bal,1,.bal,720859680
+BAML,programming,#a855f7,Purple,,.baml,1,.baml,502521509
+BASIC,programming,#ff0000,Red,,.bas,1,.bas,28923963
+Batchfile,programming,#C1F12E,Green,,.bat,2,.bat .cmd,29
+BBC BASIC,programming,#004499,Blue,,.bas,1,.bas,980104359
+BBCode,markup,#CAFF42,Green,,.bbcode,1,.bbcode,206921123
+Beef,programming,#a52f4e,Pink,,.bf,1,.bf,545626333
+Befunge,programming,,,,.befunge,2,.befunge .bf,30
+Bend,programming,#8b83b5,Blue,,.bend,1,.bend,571794812
+Berry,programming,#15A13C,Green,,.be,1,.be,121855308
+BibTeX,markup,#778899,Blue,TeX,.bib,2,.bib .bibtex,982188347
+BibTeX Style,programming,,,,.bst,1,.bst,909569041
+Bicep,programming,#519aba,Blue,,.bicep,2,.bicep .bicepparam,321200902
+Bikeshed,markup,#5562ac,Blue,,.bs,1,.bs,1055528081
+BIRD2,data,#b6d7e4,Blue,,,0,,584191811
+Bison,programming,#6A463F,Red,Yacc,.bison,1,.bison,31
+BitBake,programming,#00bce4,Teal,,.bb,4,.bb .bbappend .bbclass .inc,32
+Blade,markup,#f7523f,Red,,.blade,2,.blade .blade.php,33
+BlitzBasic,programming,#00FFAE,Green,,.bb,2,.bb .decls,34
+BlitzMax,programming,#cd6400,Orange and brown,,.bmx,1,.bmx,35
+Blueprint,markup,#3584E4,Blue,,.blp,1,.blp,765545512
+Bluespec,programming,#12223c,Blue,,.bsv,1,.bsv,36
+Bluespec BH,programming,#12223c,Blue,Bluespec,.bs,1,.bs,641580358
+Boo,programming,#d4bec1,Shades of gray,,.boo,1,.boo,37
+Boogie,programming,#c80fa0,Pink,,.bpl,1,.bpl,955017407
+BQN,programming,#2b7067,Teal,,.bqn,1,.bqn,330386870
+Brainfuck,programming,#2F2530,Shades of gray,,.b,2,.b .bf,38
+BrighterScript,programming,#66AABB,Teal,,.bs,1,.bs,943571030
+Brightscript,programming,#662D91,Purple,,.brs,1,.brs,39
+Browserslist,data,#ffd539,Yellow,,,0,,153503348
+Bru,markup,#F4AA41,Orange and brown,,.bru,1,.bru,906627898
+BuildStream,data,#006bff,Blue,,.bst,1,.bst,84359046
+C,programming,#555555,Shades of gray,,.c,5,.c .cats .h .h.in .idc,41
+C#,programming,#7355dd,Blue,,.cs,5,.cs .cake .cs.pp .csx .linq,42
+C++,programming,#f34b7d,Pink,,.cpp,20,.cpp .c++ .cc .cp .cppm .cxx .h .h++ .hh .hpp .hxx .inc .inl .ino .ipp .ixx .re .tcc .tpp .txx,43
+C-ObjDump,data,,,,.c-objdump,1,.c-objdump,44
+C2hs Haskell,programming,,,Haskell,.chs,1,.chs,45
+C3,programming,#2563eb,Blue,,.c3,1,.c3,769248603
+Cabal Config,data,#483465,Purple,,.cabal,1,.cabal,677095381
+Caddyfile,data,#22b638,Green,,.caddyfile,1,.caddyfile,615465151
+Cadence,programming,#00ef8b,Green,,.cdc,1,.cdc,270184138
+Cairo,programming,#ff4a48,Red,,.cairo,1,.cairo,620599567
+Cairo Zero,programming,#ff4a48,Red,Cairo,.cairo,1,.cairo,891399890
+CameLIGO,programming,#3be133,Green,LigoLANG,.mligo,1,.mligo,829207807
+Cangjie,programming,#00868B,Teal,,.cj,1,.cj,581895317
+CAP CDS,programming,#0092d1,Blue,,.cds,1,.cds,390788699
+Cap'n Proto,programming,#c42727,Red,,.capnp,1,.capnp,52
+Carbon,programming,#222222,Shades of gray,,.carbon,1,.carbon,55627273
+CartoCSS,programming,,,,.mss,1,.mss,53
+Cedar,programming,#51732F,Green,,.cedar,1,.cedar,658370221
+Ceylon,programming,#dfa535,Orange and brown,,.ceylon,1,.ceylon,54
+Chapel,programming,#8dc63f,Green,,.chpl,1,.chpl,55
+Charity,programming,,,,.ch,1,.ch,56
+Checksums,data,,,,.crc32,12,.crc32 .md2 .md4 .md5 .sha1 .sha2 .sha224 .sha256 .sha256sum .sha3 .sha384 .sha512,372063053
+ChucK,programming,#3f8000,Green,,.ck,1,.ck,57
+CIL,data,,,,.cil,1,.cil,29176339
+Circom,programming,#707575,Shades of gray,,.circom,1,.circom,1042332086
+Cirru,programming,#ccccff,Blue,,.cirru,1,.cirru,58
+Clarion,programming,#db901e,Orange and brown,,.clw,1,.clw,59
+Clarity,programming,#5546ff,Blue,,.clar,1,.clar,91493841
+Classic ASP,programming,#6a40fd,Blue,,.asp,1,.asp,8
+Clean,programming,#3F85AF,Blue,,.icl,2,.icl .dcl,60
+Click,programming,#E4E6F3,Shades of gray,,.click,1,.click,61
+CLIPS,programming,#00A300,Green,,.clp,1,.clp,46
+CLLE,programming,#00C0C0,Teal,,.clle,2,.clle .clp,128466777
+Clojure,programming,#db5855,Red,,.clj,10,.clj .bb .boot .cl2 .cljc .cljs .cljs.hl .cljscm .cljx .hic,62
+Closure Templates,markup,#0d948f,Teal,,.soy,1,.soy,357046146
+Cloud Firestore Security Rules,data,#FFA000,Orange and brown,,,0,,407996372
+Clue,programming,#0009b5,Blue,,.clue,1,.clue,163763508
+CMake,programming,#DA3434,Red,,.cmake,2,.cmake .cmake.in,47
+COBOL,programming,,,,.cob,5,.cob .cbl .ccp .cobol .cpy,48
+CODEOWNERS,data,,,,,0,,321684729
+CodeQL,programming,#140f46,Blue,,.ql,2,.ql .qll,424259634
+CoffeeScript,programming,#244776,Blue,,.coffee,6,.coffee ._coffee .cake .cjsx .coffee.erb .iced,63
+ColdFusion,programming,#ed2cd6,Pink,,.cfm,2,.cfm .cfml,64
+ColdFusion CFC,programming,#ed2cd6,Pink,ColdFusion,.cfc,1,.cfc,65
+COLLADA,data,#F1A42B,Orange and brown,,.dae,1,.dae,49
+Common Lisp,programming,#3fb68b,Green,,.lisp,8,.lisp .asd .cl .l .lsp .ny .podsl .sexp,66
+Common Workflow Language,programming,#B5314C,Red,,.cwl,1,.cwl,988547172
+Compact,programming,#3d6bfc,Blue,,.compact,1,.compact,150469806
+Component Pascal,programming,#B0CE4E,Green,,.cp,2,.cp .cps,67
+CoNLL-U,data,,,,.conllu,2,.conllu .conll,421026389
+Cooklang,markup,#E15A29,Orange and brown,,.cook,1,.cook,788037493
+Cool,programming,,,,.cl,1,.cl,68
+Cpp-ObjDump,data,,,,.cppobjdump,5,.cppobjdump .c++-objdump .c++objdump .cpp-objdump .cxx-objdump,70
+CQL,programming,#006091,Blue,,.cql,1,.cql,71155397
+Creole,prose,,,,.creole,1,.creole,71
+crontab,data,#ead7ac,Orange and brown,,,0,,705203557
+Crystal,programming,#000100,Shades of gray,,.cr,1,.cr,72
+CSON,data,#244776,Blue,,.cson,1,.cson,424
+Csound,programming,#1a1a1a,Shades of gray,,.orc,2,.orc .udo,73
+Csound Document,programming,#1a1a1a,Shades of gray,,.csd,1,.csd,74
+Csound Score,programming,#1a1a1a,Shades of gray,,.sco,1,.sco,75
+CSS,markup,#663399,Purple,,.css,1,.css,50
+CSV,data,#237346,Green,,.csv,1,.csv,51
+Cuda,programming,#3A4E3A,Shades of gray,,.cu,2,.cu .cuh,77
+CUE,programming,#5886E1,Blue,,.cue,1,.cue,356063509
+Cue Sheet,data,,,,.cue,1,.cue,942714150
+cURL Config,data,,,INI,,0,,992375436
+Curry,programming,#531242,Pink,,.curry,1,.curry,439829048
+CWeb,programming,#00007a,Blue,,.w,1,.w,657332628
+Cycript,programming,,,,.cy,1,.cy,78
+Cylc,data,#00b3fd,Blue,INI,.cylc,1,.cylc,476447814
+Cypher,programming,#34c0eb,Teal,,.cyp,2,.cyp .cypher,850806976
+Cython,programming,#fedf5b,Yellow,,.pyx,3,.pyx .pxd .pxi,79
+D,programming,#ba595e,Red,,.d,2,.d .di,80
+D-ObjDump,data,,,,.d-objdump,1,.d-objdump,81
+D2,markup,#526ee8,Blue,,.d2,1,.d2,37531557
+Dafny,programming,#FFEC25,Yellow,,.dfy,1,.dfy,969323346
+Darcs Patch,data,#8eff23,Green,,.darcspatch,2,.darcspatch .dpatch,86
+Dart,programming,#00B4AB,Teal,,.dart,1,.dart,87
+Daslang,programming,#d3d3d3,Shades of gray,,.das,1,.das,648759486
+DataFlex,programming,#ff5f1f,Orange and brown,,.pkg,1,.pkg,677000987
+DataWeave,programming,#003a52,Blue,,.dwl,1,.dwl,974514097
+DAX,programming,#F7E17C,Yellow,,.dax,1,.dax,968586875
+Debian Package Control File,data,#D70751,Pink,,.dsc,1,.dsc,527438264
+DenizenScript,programming,#FBEE96,Yellow,,.dsc,1,.dsc,435000929
+desktop,data,,,INI,.desktop,2,.desktop .desktop.in,412
+Device Modeling Language,programming,#0068B5,Blue,,.dml,1,.dml,806438883
+Dhall,programming,#dfafff,Purple,,.dhall,1,.dhall,793969321
+Diff,data,,,,.diff,2,.diff .patch,88
+DIGITAL Command Language,programming,,,,.com,1,.com,82
+dircolors,data,,,,.dircolors,1,.dircolors,691605112
+DirectX 3D File,data,#aace60,Green,,.x,1,.x,201049282
+DM,programming,#447265,Green,,.dm,1,.dm,83
+DNS Zone,data,,,,.zone,2,.zone .arpa,84
+Dockerfile,programming,#384d54,Shades of gray,,.dockerfile,2,.dockerfile .containerfile,89
+Dogescript,programming,#cca760,Orange and brown,,.djs,1,.djs,90
+Dotenv,data,#e5d559,Yellow,,.env,1,.env,111148035
+DTrace,programming,,,,.d,1,.d,85
+Dune,programming,#89421e,Orange and brown,,,0,,754574151
+Dylan,programming,#6c616e,Shades of gray,,.dylan,4,.dylan .dyl .intr .lid,91
+E,programming,#ccce35,Yellow,,.e,1,.e,92
+E-mail,data,,,,.eml,2,.eml .mbox,529653389
+Eagle,data,,,,.sch,2,.sch .brd,97
+Earthly,programming,#2af0ff,Teal,,,0,,963512632
+Easybuild,data,#069406,Green,Python,.eb,1,.eb,342840477
+EasyCrypt,programming,#2a5db0,Blue,,.ec,1,.ec,1032978328
+EBNF,data,,,,.ebnf,1,.ebnf,430
+eC,programming,#913960,Pink,,.ec,2,.ec .eh,413
+Ecere Projects,data,#913960,Pink,JavaScript,.epj,1,.epj,98
+ECL,programming,#8a1267,Pink,,.ecl,2,.ecl .eclxml,93
+ECLiPSe,programming,#001d9d,Blue,Prolog,.ecl,1,.ecl,94
+Ecmarkup,markup,#eb8131,Orange and brown,HTML,.html,1,.html,844766630
+Edge,markup,#0dffe0,Teal,,.edge,1,.edge,460509620
+EdgeQL,programming,#31A7FF,Blue,,.edgeql,2,.edgeql .esdl,925235833
+EditorConfig,data,#fff1f2,Shades of gray,INI,.editorconfig,1,.editorconfig,96139566
+Edje Data Collection,data,,,,.edc,1,.edc,342840478
+edn,data,,,,.edn,1,.edn,414
+Eiffel,programming,#4d6977,Blue,,.e,1,.e,99
+EJS,markup,#a91e50,Pink,,.ejs,4,.ejs .ect .ejs.t .jst,95
+Elixir,programming,#8847B9,Purple,,.ex,2,.ex .exs,100
+Elm,programming,#60B5CC,Teal,,.elm,1,.elm,101
+Elvish,programming,#55BB55,Green,,.elv,1,.elv,570996448
+Elvish Transcript,programming,#55BB55,Green,Elvish,,0,,452025714
+Emacs Lisp,programming,#c065db,Purple,,.el,4,.el .eld .emacs .emacs.desktop,102
+EmberScript,programming,#FFF4F3,Shades of gray,,.em,2,.em .emberscript,103
+env-spec,data,#f59956,Orange and brown,,,0,,124121082
+EQ,programming,#a78649,Orange and brown,,.eq,1,.eq,96
+Erlang,programming,#B83998,Pink,,.erl,8,.erl .app .app.src .es .escript .hrl .xrl .yrl,104
+Euphoria,programming,#FF790B,Orange and brown,,.e,2,.e .ex,880693982
+F#,programming,#b845fc,Purple,,.fs,3,.fs .fsi .fsx,105
+F*,programming,#572e30,Red,,.fst,2,.fst .fsti,336943375
+Factor,programming,#636746,Yellow,,.factor,1,.factor,108
+Fancy,programming,#7b9db4,Blue,,.fy,2,.fy .fancypack,109
+Fantom,programming,#14253c,Blue,,.fan,1,.fan,110
+Faust,programming,#c37240,Orange and brown,,.dsp,1,.dsp,622529198
+Fennel,programming,#fff3d7,Orange and brown,,.fnl,1,.fnl,239946126
+FIGlet Font,data,#FFDDBB,Orange and brown,,.flf,1,.flf,686129783
+Filebench WML,programming,#F6B900,Yellow,,.f,1,.f,111
+Filterscript,programming,,,RenderScript,.fs,1,.fs,112
+FIRRTL,programming,#2f632f,Green,,.fir,1,.fir,906694254
+fish,programming,#4aae47,Green,Shell,.fish,1,.fish,415
+FlatBuffers,data,#ed284a,Red,,.fbs,1,.fbs,577640576
+Flix,programming,#d44a45,Red,,.flix,1,.flix,800935960
+Fluent,programming,#ffcc33,Yellow,,.ftl,1,.ftl,206353404
+FLUX,programming,#88ccff,Blue,,.fx,2,.fx .flux,106
+Formatted,data,,,,.for,2,.for .eam.fs,113
+Forth,programming,#341708,Orange and brown,,.fth,8,.fth .4th .f .for .forth .fr .frt .fs,114
+Fortran,programming,#4d41b1,Blue,,.f,4,.f .f77 .for .fpp,107
+Fortran Free Form,programming,#4d41b1,Blue,Fortran,.f90,4,.f90 .f03 .f08 .f95,761352333
+FPP,programming,#d37327,Orange and brown,,.fpp,2,.fpp .fppi,252360067
+FreeBASIC,programming,#141AC9,Blue,,.bi,2,.bi .bas,472896659
+FreeMarker,programming,#0050b2,Blue,,.ftl,2,.ftl .ftlh,115
+Frege,programming,#00cafe,Teal,,.fr,1,.fr,116
+Futhark,programming,#5f021f,Pink,,.fut,1,.fut,97358117
+G-code,programming,#D08CF2,Purple,,.g,4,.g .cnc .gco .gcode,117
+Game Maker Language,programming,#71b417,Green,,.gml,1,.gml,125
+GAML,programming,#FFC766,Orange and brown,,.gaml,1,.gaml,290345951
+GAMS,programming,#f49a22,Orange and brown,,.gms,1,.gms,118
+GAP,programming,#0000cc,Blue,,.g,5,.g .gap .gd .gi .tst,119
+GCC Machine Description,programming,#FFCFAB,Orange and brown,,.md,1,.md,121
+GDB,programming,,,,.gdb,2,.gdb .gdbinit,122
+GDScript,programming,#355570,Blue,,.gd,1,.gd,123
+GDShader,programming,#478CBF,Blue,,.gdshader,2,.gdshader .gdshaderinc,694638086
+GEDCOM,data,#003058,Blue,,.ged,1,.ged,459577965
+Gemfile.lock,data,#701516,Red,,,0,,907065713
+Gemini,prose,#ff6900,Orange and brown,,.gmi,1,.gmi,310828396
+Genero 4gl,programming,#63408e,Purple,,.4gl,1,.4gl,986054050
+Genero per,markup,#d8df39,Yellow,,.per,1,.per,902995658
+Genie,programming,#fb855d,Orange and brown,,.gs,1,.gs,792408528
+Genshi,programming,#951531,Red,,.kid,1,.kid,126
+Gentoo Ebuild,programming,#9400ff,Purple,Shell,.ebuild,1,.ebuild,127
+Gentoo Eclass,programming,#9400ff,Purple,Shell,.eclass,1,.eclass,128
+Gerber Image,data,#d20b00,Red,,.gbr,16,.gbr .cmp .gbl .gbo .gbp .gbs .gko .gml .gpb .gpt .gtl .gto .gtp .gts .ncl .sol,404627610
+Gettext Catalog,prose,,,,.po,2,.po .pot,129
+Gherkin,programming,#5B2063,Pink,,.feature,2,.feature .story,76
+Git Attributes,data,#F44D27,Red,,,0,,956324166
+Git Commit,data,#F44D27,Red,,,0,,131750475
+Git Config,data,#F44D27,Red,INI,.gitconfig,1,.gitconfig,807968997
+Git Revision List,data,#F44D27,Red,,,0,,461881235
+Gleam,programming,#ffaff3,Pink,,.gleam,1,.gleam,1054258749
+Glimmer JS,programming,#F5835F,Red,JavaScript,.gjs,1,.gjs,5523150
+Glimmer TS,programming,#3178c6,Blue,TypeScript,.gts,1,.gts,95110458
+GLSL,programming,#5686a5,Blue,,.glsl,23,.glsl .fp .frag .frg .fs .fsh .fshader .geo .geom .glslf .glslv .gs .gshader .rchit .rmiss .shader .tesc .tese .vert .vrx .vs .vsh .vshader,124
+Glyph,programming,#c1ac7f,Orange and brown,,.glf,1,.glf,130
+Glyph Bitmap Distribution Format,data,,,,.bdf,1,.bdf,997665271
+GN,data,,,,.gn,2,.gn .gni,302957008
+Gno,programming,#226c57,Green,,.gno,1,.gno,279301301
+Gnuplot,programming,#f0a9f0,Pink,,.gp,6,.gp .gnu .gnuplot .p .plot .plt,131
+Go,programming,#00ADD8,Teal,,.go,1,.go,132
+Go Checksums,data,#00ADD8,Teal,,,0,,1054391671
+Go Module,data,#00ADD8,Teal,,,0,,947461016
+Go Template,markup,#00ADD8,Teal,,.gohtml,5,.gohtml .gotmpl .html.tmpl .tmpl .tpl,247918769
+Go Workspace,data,#00ADD8,Teal,,,0,,934546256
+Godot Resource,data,#355570,Blue,,.gdnlib,4,.gdnlib .gdns .tres .tscn,738107771
+Golo,programming,#88562A,Orange and brown,,.golo,1,.golo,133
+Goose,programming,#40E0D0,Teal,,.goose,1,.goose,897293049
+Gosu,programming,#82937f,Shades of gray,,.gs,4,.gs .gst .gsx .vark,134
+Grace,programming,#615f8b,Blue,,.grace,1,.grace,135
+Gradle,data,#02303a,Teal,,.gradle,1,.gradle,136
+Gradle Kotlin DSL,data,#02303a,Teal,Gradle,.gradle.kts,1,.gradle.kts,432600901
+Grammatical Framework,programming,#ff0000,Red,,.gf,1,.gf,137
+Graph Modeling Language,data,,,,.gml,1,.gml,138
+GraphQL,data,#e10098,Pink,,.graphql,3,.graphql .gql .graphqls,139
+Graphviz (DOT),data,#2596be,Blue,,.dot,2,.dot .gv,140
+Groovy,programming,#4298b8,Blue,,.groovy,4,.groovy .grt .gtpl .gvy,142
+Groovy Server Pages,programming,#4298b8,Blue,Groovy,.gsp,1,.gsp,143
+GSC,programming,#FF6800,Orange and brown,,.gsc,3,.gsc .csc .gsh,257856279
+GtkRC,data,#7fe719,Green,,.gtkrc,1,.gtkrc,876401352
+Hack,programming,#878787,Shades of gray,,.hack,4,.hack .hh .hhi .php,153
+Haml,markup,#ece2a9,Yellow,,.haml,2,.haml .haml.deface,154
+Handlebars,markup,#f7931e,Orange and brown,,.handlebars,2,.handlebars .hbs,155
+HAProxy,data,#106da9,Blue,,.cfg,1,.cfg,366607477
+Harbour,programming,#0e60e3,Blue,,.hb,1,.hb,156
+Hare,programming,#9d7424,Orange and brown,,.ha,1,.ha,463518941
+Haskell,programming,#5e5086,Purple,,.hs,3,.hs .hs-boot .hsc,157
+Haxe,programming,#df7900,Orange and brown,,.hx,2,.hx .hxsl,158
+HCL,programming,#844FBA,Purple,,.hcl,6,.hcl .nomad .tf .tfvars .tofu .workflow,144
+HIP,programming,#4F3A4F,Shades of gray,,.hip,1,.hip,674379998
+HiveQL,programming,#dce200,Yellow,,.q,2,.q .hql,931814087
+HLASM,programming,#2ba84a,Green,,.asm,1,.asm,266785623
+HLSL,programming,#aace60,Green,,.hlsl,5,.hlsl .cginc .fx .fxh .hlsli,145
+HOCON,data,#9ff8ee,Teal,,.hocon,1,.hocon,679725279
+HolyC,programming,#ffefaf,Yellow,,.hc,1,.hc,928121743
+hoon,programming,#00b171,Green,,.hoon,1,.hoon,560883276
+Hosts File,data,#308888,Teal,,,0,,231021894
+HTML,markup,#e34c26,Red,,.html,7,.html .hta .htm .html.hl .inc .xht .xhtml,146
+HTML+ECR,markup,#2e1052,Purple,HTML,.ecr,1,.ecr,148
+HTML+EEX,markup,#6e4a7e,Purple,HTML,.html.eex,3,.html.eex .heex .leex,149
+HTML+ERB,markup,#701516,Red,HTML,.erb,3,.erb .erb.deface .rhtml,150
+HTML+PHP,markup,#4f5d95,Blue,HTML,.phtml,1,.phtml,151
+HTML+Razor,markup,#512be4,Blue,HTML,.cshtml,2,.cshtml .razor,479039817
+HTTP,data,#005C9C,Blue,,.http,1,.http,152
+Hurl,programming,#FF0288,Pink,,.hurl,1,.hurl,959040217
+HXML,data,#f68712,Orange and brown,,.hxml,1,.hxml,786683730
+Hy,programming,#7790B2,Blue,,.hy,1,.hy,159
+HyPhy,programming,,,,.bf,1,.bf,160
+iCalendar,data,#ec564c,Red,,.ics,2,.ics .ical,98384424
+IDL,programming,#a3522f,Orange and brown,,.pro,2,.pro .dlm,161
+Idris,programming,#b30000,Red,,.idr,2,.idr .lidr,165
+IFC,data,,,STEP,.ifc,1,.ifc,423304113
+Ignore List,data,#000000,Shades of gray,,.gitignore,1,.gitignore,74444240
+IGOR Pro,programming,#0000cc,Blue,,.ipf,1,.ipf,162
+IL Assembly,programming,#512BD4,Blue,,.il,1,.il,592065806
+ImageJ Macro,programming,#99AAFF,Blue,,.ijm,1,.ijm,575143428
+Imba,programming,#16cec6,Teal,,.imba,1,.imba,1057618448
+ImHex Pattern Language,programming,#3a6be0,Blue,,.hexpat,1,.hexpat,805861688
+Indent Profile,data,#54463a,Shades of gray,,,0,,1064163815
+Inform 7,programming,,,,.ni,2,.ni .i7x,166
+INI,data,#d1dbe0,Shades of gray,,.ini,17,.ini .cfg .cnf .container .dof .frm .lektorproject .mount .network .prefs .pro .properties .service .socket .target .timer .url,163
+Ink,programming,,,,.ink,1,.ink,838252715
+Inno Setup,programming,#264b99,Blue,,.iss,2,.iss .isl,167
+Io,programming,#a9188d,Pink,,.io,1,.io,168
+Ioke,programming,#078193,Teal,,.ik,1,.ik,169
+IRC log,data,,,,.irclog,2,.irclog .weechatlog,164
+Isabelle,programming,#FEFE00,Yellow,,.thy,1,.thy,170
+Isabelle ROOT,programming,#FEFE00,Yellow,Isabelle,,0,,171
+ISPC,programming,#2D68B1,Blue,,.ispc,1,.ispc,327071
+J,programming,#9EEDFF,Teal,,.ijs,1,.ijs,172
+Jac,programming,#FC792D,Orange and brown,,.jac,1,.jac,235277043
+Jai,programming,#ab8b4b,Orange and brown,,.jai,1,.jai,70127133
+Janet,programming,#0886a5,Teal,,.janet,1,.janet,1028705371
+JAR Manifest,data,#b07219,Orange and brown,,,0,,447261135
+Jasmin,programming,#d03600,Orange and brown,,.j,1,.j,180
+JASS,programming,#FF0303,Red,,.j,1,.j,504860504
+Java,programming,#b07219,Orange and brown,,.java,3,.java .jav .jsh,181
+Java Properties,data,#2A6277,Blue,,.properties,1,.properties,519377561
+Java Server Pages,programming,#2A6277,Blue,Java,.jsp,2,.jsp .tag,182
+Java Template Engine,programming,#2A6277,Blue,Java,.jte,1,.jte,599494012
+JavaScript,programming,#f1e05a,Yellow,,.js,25,.js ._js .bones .cjs .es .es6 .frag .gs .jake .javascript .jsb .jscad .jsfl .jslib .jsm .jspre .jss .jsx .mjs .njs .pac .sjs .ssjs .xsjs .xsjslib,183
+JavaScript+ERB,programming,#f1e05a,Yellow,JavaScript,.js.erb,1,.js.erb,914318960
+JCL,programming,#d90e09,Red,,.jcl,1,.jcl,316620079
+Jest Snapshot,data,#15c213,Green,,.snap,1,.snap,774635084
+JetBrains MPS,programming,#21D789,Green,,.mps,3,.mps .mpl .msd,465165328
+JFlex,programming,#DBCA00,Yellow,Lex,.flex,2,.flex .jflex,173
+Jinja,markup,#a52a22,Red,,.jinja,3,.jinja .j2 .jinja2,147
+Jison,programming,#56b3cb,Teal,Yacc,.jison,1,.jison,284531423
+Jison Lex,programming,#56b3cb,Teal,Lex,.jisonlex,1,.jisonlex,406395330
+Jolie,programming,#843179,Pink,,.ol,2,.ol .iol,998078858
+jq,programming,#c7254e,Pink,,.jq,1,.jq,905371884
+JSON,data,#292929,Shades of gray,,.json,22,.json .4DForm .4DProject .avsc .geojson .gltf .har .ice .JSON-tmLanguage .json.example .jsonl .mcmeta .sarif .slnlaunch .tact .tfstate .tfstate.backup .topojson .webapp .webmanifest .yy .yyp,174
+JSON with Comments,data,#292929,Shades of gray,JSON,.jsonc,19,.jsonc .code-snippets .code-workspace .hujson .sublime-build .sublime-color-scheme .sublime-commands .sublime-completions .sublime-keymap .sublime-macro .sublime-menu .sublime-mousemap .sublime-project .sublime-settings .sublime-theme .sublime-workspace .sublime_metrics .sublime_session .tsconfig.json,423
+JSON5,data,#267CB9,Blue,,.json5,1,.json5,175
+JSONiq,programming,#40d47e,Green,,.jq,1,.jq,177
+JSONLD,data,#0c479c,Blue,,.jsonld,1,.jsonld,176
+Jsonnet,programming,#0064bd,Blue,,.jsonnet,2,.jsonnet .libsonnet,664885656
+Julia,programming,#a270ba,Purple,,.jl,1,.jl,184
+Julia REPL,programming,#a270ba,Purple,Julia,,0,,220689142
+Jupyter Notebook,markup,#DA5B0B,Orange and brown,,.ipynb,1,.ipynb,185
+Just,programming,#384d54,Shades of gray,,.just,1,.just,128447695
+Kaitai Struct,programming,#773b37,Red,,.ksy,1,.ksy,818804755
+KakouneScript,programming,#6f8042,Green,,.kak,1,.kak,603336474
+KCL,programming,#7ABABF,Teal,,.k,1,.k,1052003890
+KDL,data,#ffb3b3,Red,,.kdl,1,.kdl,931123626
+KerboScript,programming,#41adf0,Blue,,.ks,1,.ks,59716426
+KerML,programming,#5C6BC0,Blue,,.kerml,1,.kerml,435722551
+KFramework,programming,#4195c5,Blue,,.k,1,.k,9479532
+KiCad Layout,data,#2f4aab,Blue,,.kicad_pcb,3,.kicad_pcb .kicad_mod .kicad_wks,187
+KiCad Legacy Layout,data,#2f4aab,Blue,,.brd,1,.brd,140848857
+KiCad Schematic,data,#2f4aab,Blue,,.kicad_sch,3,.kicad_sch .kicad_sym .sch,622447435
+Kickstart,data,,,,.ks,1,.ks,692635484
+Kit,markup,,,,.kit,1,.kit,188
+Koka,programming,#215166,Blue,,.kk,1,.kk,597930447
+KoLmafia ASH,programming,#B9D9B9,Green,,.ash,1,.ash,852099832
+Kotlin,programming,#A97BFF,Purple,,.kt,3,.kt .ktm .kts,189
+KRL,programming,#28430A,Green,,.krl,1,.krl,186
+Kusto,data,,,,.csl,2,.csl .kql,225697190
+kvlang,markup,#1da6e0,Blue,,.kv,1,.kv,970675279
+LabVIEW,programming,#fede06,Yellow,,.lvproj,3,.lvproj .lvclass .lvlib,194
+Lambdapi,programming,#8027a3,Purple,,.lp,1,.lp,759240513
+Langium,programming,#2c8c87,Teal,,.langium,1,.langium,548603830
+Lark,data,#2980B9,Blue,,.lark,1,.lark,758480799
+Lasso,programming,#999999,Shades of gray,,.lasso,4,.lasso .las .lasso8 .lasso9,195
+Latte,markup,#f2a542,Orange and brown,,.latte,1,.latte,196
+Lean,programming,#3d6ac9,Blue,,.lean,2,.lean .hlean,197
+Lean 4,programming,,,Lean,.lean,1,.lean,455147478
+Leo,programming,#C4FFC2,Green,,.leo,1,.leo,916034822
+Less,markup,#1d365d,Blue,,.less,1,.less,198
+Lex,programming,#DBCA00,Yellow,,.l,2,.l .lex,199
+LFE,programming,#4C3023,Orange and brown,,.lfe,1,.lfe,190
+LigoLANG,programming,#0e74ff,Blue,,.ligo,1,.ligo,1040646257
+LilyPond,programming,#9ccc7c,Green,,.ly,2,.ly .ily,200
+Limbo,programming,,,,.b,2,.b .m,201
+Linear Programming,programming,,,,.lp,1,.lp,377204539
+Linker Script,programming,,,,.ld,3,.ld .lds .x,202
+Linux Kernel Module,data,,,,.mod,1,.mod,203
+Liquid,markup,#67b8de,Blue,,.liquid,1,.liquid,204
+Liquidsoap,programming,#990066,Pink,,.liq,1,.liq,614641732
+Literate Agda,programming,#315665,Blue,Agda,.lagda,1,.lagda,205
+Literate CoffeeScript,programming,#244776,Blue,CoffeeScript,.litcoffee,2,.litcoffee .coffee.md,206
+Literate Haskell,programming,#5e5086,Purple,Haskell,.lhs,1,.lhs,207
+LiveCode Script,programming,#0c5ba5,Blue,,.livecodescript,1,.livecodescript,891017
+LiveScript,programming,#499886,Teal,,.ls,2,.ls ._ls,208
+LLVM,programming,#185619,Green,,.ll,1,.ll,191
+LLVM TableGen,programming,#6E8B3D,Green,,.td,1,.td,184265095
+Lobster,programming,#f95428,Red,,.lobster,1,.lobster,790066842
+Logos,programming,,,,.xm,3,.xm .x .xi,209
+Logtalk,programming,#295b9a,Blue,,.lgt,2,.lgt .logtalk,210
+LOLCODE,programming,#cc9900,Yellow,,.lol,1,.lol,192
+LookML,programming,#652B81,Purple,,.lkml,2,.lkml .lookml,211
+LoomScript,programming,,,,.ls,1,.ls,212
+lsFusion,programming,#2DC1F7,Blue,,.lsf,1,.lsf,738602892
+LSL,programming,#3d9970,Green,,.lsl,2,.lsl .lslp,193
+LTspice Symbol,data,,,,.asy,1,.asy,1013566805
+Lua,programming,#000080,Blue,,.lua,8,.lua .fcgi .nse .p8 .pd_lua .rbxs .rockspec .wlua,213
+Luau,programming,#00A2FF,Blue,,.luau,1,.luau,365050359
+Lumerical Script,programming,,,,.lsf,1,.lsf,214100541
+M,programming,,,,.mumps,2,.mumps .m,214
+M3U,data,#179C7D,Teal,,.m3u,2,.m3u .m3u8,89638692
+M4,programming,,,,.m4,2,.m4 .mc,215
+M4Sugar,programming,,,M4,.m4,1,.m4,216
+Macaulay2,programming,#d8ffff,Teal,,.m2,1,.m2,34167825
+Makefile,programming,#427819,Green,,.mak,6,.mak .d .make .makefile .mk .mkfile,220
+Mako,programming,#7e858d,Shades of gray,,.mako,2,.mako .mao,221
+Maple,programming,#00476d,Blue,,.maple,2,.maple .mpl,605847501
+Markdown,prose,#083fa1,Blue,,.md,11,.md .livemd .markdown .mdown .mdwn .mkd .mkdn .mkdown .ronn .scd .workbook,222
+Marko,markup,#42bff2,Blue,,.marko,1,.marko,932782397
+Mask,markup,#f97732,Orange and brown,,.mask,1,.mask,223
+Mathematical Programming System,programming,#0530ad,Blue,,.mps,1,.mps,429002699
+MATLAB,programming,#e16737,Orange and brown,,.matlab,2,.matlab .m,225
+Maven POM,data,,,XML,,0,,226
+Max,programming,#c4a79c,Orange and brown,,.maxpat,5,.maxpat .maxhelp .maxproj .mxt .pat,227
+MAXScript,programming,#00a6a6,Teal,,.ms,2,.ms .mcr,217
+mcfunction,programming,#E22837,Red,,.mcfunction,1,.mcfunction,462488745
+mdsvex,markup,#5f9ea0,Teal,,.svx,1,.svx,566198445
+MDX,markup,#fcb32c,Orange and brown,,.mdx,1,.mdx,512838272
+Mercury,programming,#ff2b2b,Red,,.m,2,.m .moo,229
+Mermaid,markup,#ff3670,Pink,,.mmd,2,.mmd .mermaid,385992043
+Meson,programming,#007800,Green,,,0,,799141244
+METAFONT,programming,#8a4a2b,Orange and brown,,.mf,1,.mf,1058854440
+Metal,programming,#8f14e9,Purple,,.metal,1,.metal,230
+MetaPost,programming,#2b6cb0,Blue,,.mp,1,.mp,330845793
+MeTTa,programming,#6a5acd,Blue,,.metta,1,.metta,1037612668
+Microsoft Developer Studio Project,data,,,,.dsp,1,.dsp,800983837
+Microsoft Visual Studio Solution,data,,,,.sln,1,.sln,849523096
+MiniD,programming,,,,.minid,1,.minid,231
+MiniScript,programming,#4B4A56,Shades of gray,,.ms,1,.ms,704299647
+MiniYAML,data,#ff1111,Red,,.yaml,2,.yaml .yml,4896465
+MiniZinc,programming,#06a9e6,Blue,,.mzn,1,.mzn,238874535
+MiniZinc Data,data,,,,.dzn,1,.dzn,938193433
+Mint,programming,#02b046,Green,,.mint,1,.mint,968740319
+Mirah,programming,#c7a938,Yellow,,.druby,3,.druby .duby .mirah,232
+mIRC Script,programming,#3d57c3,Blue,,.mrc,1,.mrc,517654727
+MLIR,programming,#5EC8DB,Teal,,.mlir,1,.mlir,448253929
+Modelica,programming,#de1d31,Red,,.mo,1,.mo,233
+Modula-2,programming,#10253f,Blue,,.mod,1,.mod,234
+Modula-3,programming,#223388,Blue,,.i3,4,.i3 .ig .m3 .mg,564743864
+Module Management System,programming,,,,.mms,2,.mms .mmk,235
+Mojo,programming,#ff4c1f,Red,,.mojo,1,.mojo,1045019587
+Monkey,programming,,,,.monkey,2,.monkey .monkey2,236
+Monkey C,programming,#8D6747,Orange and brown,,.mc,1,.mc,231751931
+Moocode,programming,,,,.moo,1,.moo,237
+MoonBit,programming,#b92381,Pink,,.mbt,1,.mbt,181453007
+MoonScript,programming,#ff4585,Pink,,.moon,1,.moon,238
+Motoko,programming,#fbb03b,Orange and brown,,.mo,1,.mo,202937027
+Motorola 68K Assembly,programming,#005daa,Blue,Assembly,.asm,5,.asm .i .inc .s .x68,477582706
+Move,programming,#4a137a,Purple,,.move,1,.move,638334599
+MQL4,programming,#62A8D6,Blue,,.mq4,2,.mq4 .mqh,426
+MQL5,programming,#4A76B8,Blue,,.mq5,2,.mq5 .mqh,427
+MTML,markup,#b7e1f4,Blue,,.mtml,1,.mtml,218
+MUF,programming,,,Forth,.muf,2,.muf .m,219
+mupad,programming,#244963,Blue,,.mu,1,.mu,416
+Muse,prose,,,,.muse,1,.muse,474864066
+Mustache,markup,#724b3b,Orange and brown,,.mustache,1,.mustache,638334590
+Myghty,programming,,,,.myt,1,.myt,239
+nanorc,data,#2d004d,Purple,INI,.nanorc,1,.nanorc,775996197
+Nasal,programming,#1d2c4e,Blue,,.nas,1,.nas,178322513
+NASL,programming,,,,.nasl,2,.nasl .inc,171666519
+NCL,programming,#28431f,Green,,.ncl,1,.ncl,240
+Nearley,programming,#990000,Red,,.ne,2,.ne .nearley,521429430
+Nemerle,programming,#3d3c6e,Blue,,.n,1,.n,243
+NEON,data,,,,.neon,1,.neon,481192983
+nesC,programming,#94B0C7,Blue,,.nc,1,.nc,417
+NetLinx,programming,#0aa0ff,Blue,,.axs,2,.axs .axi,244
+NetLinx+ERB,programming,#747faa,Blue,,.axs.erb,2,.axs.erb .axi.erb,245
+NetLogo,programming,#ff6375,Red,,.nlogo,1,.nlogo,246
+NewLisp,programming,#87AED7,Blue,,.nl,3,.nl .lisp .lsp,247
+Nextflow,programming,#0DC09D,Teal,,.nf,1,.nf,506780613
+Nginx,data,#009639,Green,,.nginx,3,.nginx .nginxconf .vhost,248
+Nickel,programming,#E0C3FC,Purple,,.ncl,1,.ncl,1067292664
+Nim,programming,#ffc200,Yellow,,.nim,5,.nim .nim.cfg .nimble .nimrod .nims,249
+Ninja,data,,,,.ninja,1,.ninja,250
+Nit,programming,#009917,Green,,.nit,1,.nit,251
+Nix,programming,#7e7eff,Blue,,.nix,1,.nix,252
+NL,data,,,,.nl,1,.nl,241
+NMODL,programming,#00356B,Blue,,.mod,1,.mod,136456478
+Noir,programming,#2f1f49,Purple,,.nr,1,.nr,813068465
+NPM Config,data,#cb3837,Red,INI,,0,,685022663
+NSIS,programming,,,,.nsi,2,.nsi .nsh,242
+Nu,programming,#c9df40,Yellow,,.nu,1,.nu,253
+NumPy,programming,#9C8AF9,Blue,Python,.numpy,3,.numpy .numpyw .numsc,254
+Nunjucks,markup,#3d8137,Green,,.njk,1,.njk,461856962
+Nushell,programming,#4E9906,Green,,.nu,1,.nu,446573572
+NWScript,programming,#111522,Shades of gray,,.nss,1,.nss,731233819
+OASv2-json,data,#85ea2d,Green,OpenAPI Specification v2,.json,1,.json,834374816
+OASv2-yaml,data,#85ea2d,Green,OpenAPI Specification v2,.yaml,2,.yaml .yml,105187618
+OASv3-json,data,#85ea2d,Green,OpenAPI Specification v3,.json,1,.json,980062566
+OASv3-yaml,data,#85ea2d,Green,OpenAPI Specification v3,.yaml,2,.yaml .yml,51239111
+Oberon,programming,,,,.ob2,1,.ob2,677210597
+ObjDump,data,,,,.objdump,1,.objdump,256
+Object Data Instance Notation,data,,,,.odin,1,.odin,985227236
+Objective-C,programming,#438eff,Blue,,.m,2,.m .h,257
+Objective-C++,programming,#6866fb,Blue,,.mm,1,.mm,258
+Objective-J,programming,#ff0c5a,Pink,,.j,2,.j .sj,259
+ObjectScript,programming,#424893,Blue,,.cls,1,.cls,202735509
+OCaml,programming,#ef7a08,Orange and brown,,.ml,7,.ml .eliom .eliomi .ml4 .mli .mll .mly,255
+Odin,programming,#60AFFE,Blue,,.odin,1,.odin,889244082
+Omgrofl,programming,#cabbff,Blue,,.omgrofl,1,.omgrofl,260
+OMNeT++ MSG,programming,#a0e0a0,Green,,.msg,1,.msg,664100008
+OMNeT++ NED,programming,#08607c,Teal,,.ned,1,.ned,924868392
+ooc,programming,#b0b77e,Yellow,,.ooc,1,.ooc,418
+Opa,programming,,,,.opa,1,.opa,261
+Opal,programming,#f7ede0,Shades of gray,,.opal,1,.opal,262
+Open Policy Agent,programming,#7d9199,Shades of gray,,.rego,1,.rego,840483232
+OpenAPI Specification v2,data,#85ea2d,Green,,,0,,848295328
+OpenAPI Specification v3,data,#85ea2d,Green,,,0,,557959099
+OpenCL,programming,#ed2e2d,Red,C,.cl,2,.cl .opencl,263
+OpenEdge ABL,programming,#5ce600,Green,,.p,3,.p .cls .w,264
+OpenQASM,programming,#AA70FF,Purple,,.qasm,1,.qasm,153739399
+OpenRC runscript,programming,,,Shell,,0,,265
+OpenSCAD,programming,#e5cd45,Yellow,,.scad,1,.scad,266
+OpenStep Property List,data,,,,.plist,2,.plist .glyphs,598917541
+OpenType Feature File,data,,,,.fea,1,.fea,374317347
+Option List,data,#476732,Green,,,0,,723589315
+Org,prose,#77aa99,Green,,.org,1,.org,267
+OverpassQL,programming,#cce2aa,Green,,.overpassql,1,.overpassql,689079655
+OverPy,programming,#78b355,Green,,.opy,1,.opy,492781155
+Ox,programming,,,,.ox,3,.ox .oxh .oxo,268
+Oxygene,programming,#cdd0e3,Shades of gray,,.oxygene,1,.oxygene,269
+Oz,programming,#fab738,Orange and brown,,.oz,1,.oz,270
+P4,programming,#7055b5,Purple,,.p4,1,.p4,348895984
+Pact,programming,#F7A8B8,Red,,.pact,1,.pact,756774415
+Pan,programming,#cc0000,Red,,.pan,1,.pan,276
+Papyrus,programming,#6600cc,Purple,,.psc,1,.psc,277
+Parrot,programming,#f3ca0a,Yellow,,.parrot,1,.parrot,278
+Parrot Assembly,programming,,,Parrot,.pasm,1,.pasm,279
+Parrot Internal Representation,programming,,,Parrot,.pir,1,.pir,280
+Pascal,programming,#E3F171,Yellow,,.pas,7,.pas .dfm .dpr .inc .lpr .pascal .pp,281
+Pawn,programming,#dbb284,Orange and brown,,.pwn,3,.pwn .inc .sma,271
+PDDL,programming,#0d00ff,Blue,,.pddl,1,.pddl,736235603
+PEG.js,programming,#234d6b,Blue,,.pegjs,2,.pegjs .peggy,81442128
+Pep8,programming,#C76F5B,Red,,.pep,1,.pep,840372442
+Perl,programming,#0298c3,Teal,,.pl,10,.pl .al .cgi .fcgi .perl .ph .plx .pm .psgi .t,282
+PHP,programming,#4F5D95,Blue,,.php,10,.php .aw .ctp .fcgi .inc .php3 .php4 .php5 .phps .phpt,272
+Pic,markup,,,Roff,.pic,2,.pic .chem,425
+Pickle,data,,,,.pkl,1,.pkl,284
+PicoLisp,programming,#6067af,Blue,,.l,1,.l,285
+PigLatin,programming,#fcd7de,Red,,.pig,1,.pig,286
+Pike,programming,#005390,Blue,,.pike,2,.pike .pmod,287
+Pip Requirements,data,#FFD343,Yellow,,,0,,684385621
+pkg-config,data,#2b5e82,Blue,,.pc,2,.pc .pc.in,925023573
+Pkl,programming,#6b9543,Green,,.pkl,1,.pkl,288822799
+PL/I,programming,#0f62fe,Blue,,.pli,2,.pli .pl1,78087571
+PlantUML,data,#fbbd16,Orange and brown,,.puml,3,.puml .iuml .plantuml,833504686
+PLpgSQL,programming,#336790,Blue,,.pgsql,2,.pgsql .sql,274
+PLSQL,programming,#dad8d8,Shades of gray,,.pls,16,.pls .bdy .ddl .fnc .pck .pkb .pks .plb .plsql .prc .spc .sql .tpb .tps .trg .vw,273
+Pod,prose,,,,.pod,1,.pod,288
+Pod 6,prose,,,,.pod,2,.pod .pod6,155357471
+PogoScript,programming,#d80074,Pink,,.pogo,1,.pogo,289
+Polar,programming,#ae81ff,Purple,,.polar,1,.polar,839112914
+Pony,programming,,,,.pony,1,.pony,290
+Portugol,programming,#f8bd00,Yellow,,.por,1,.por,832391833
+PostCSS,markup,#dc3a0c,Red,CSS,.pcss,2,.pcss .postcss,262764437
+PostScript,markup,#da291c,Red,,.ps,4,.ps .eps .epsi .pfa,291
+POV-Ray SDL,programming,#6bac65,Green,,.pov,2,.pov .inc,275
+Power Query,programming,#d38e0d,Orange and brown,,.pq,1,.pq,37496382
+PowerBuilder,programming,#8f0f8d,Pink,,.pbt,4,.pbt .sra .sru .srw,292
+PowerShell,programming,#012456,Blue,,.ps1,3,.ps1 .psd1 .psm1,293
+Praat,programming,#c8506d,Red,,.praat,1,.praat,106029007
+Prisma,data,#0c344b,Blue,,.prisma,1,.prisma,499933428
+Pro*C,programming,#bb8368,Orange and brown,,.pc,1,.pc,991047534
+Processing,programming,#0096D8,Blue,,.pde,1,.pde,294
+Procfile,programming,#3B2F63,Blue,,,0,,305313959
+Proguard,data,,,,.pro,1,.pro,716513858
+Prolog,programming,#74283c,Pink,,.pl,5,.pl .plt .pro .prolog .yap,295
+Promela,programming,#de0000,Red,,.pml,1,.pml,441858312
+Propeller Spin,programming,#7fa2a7,Teal,,.spin,1,.spin,296
+Protocol Buffer,data,,,,.proto,1,.proto,297
+Protocol Buffer Text Format,data,,,,.textproto,4,.textproto .pbt .pbtxt .txtpb,436568854
+Public Key,data,,,,.asc,2,.asc .pub,298
+Pug,markup,#a86454,Red,,.jade,2,.jade .pug,179
+Puppet,programming,#302B6D,Blue,,.pp,1,.pp,299
+Pure Data,data,,,,.pd,1,.pd,300
+PureBasic,programming,#5a6986,Blue,,.pb,2,.pb .pbi,301
+PureScript,programming,#1D222D,Shades of gray,,.purs,1,.purs,302
+Pyret,programming,#ee1e10,Red,,.arr,1,.arr,252961827
+Python,programming,#3572A5,Blue,,.py,18,.py .cgi .fcgi .gyp .gypi .lmi .py3 .pyde .pyi .pyp .pyt .pyw .rpy .spec .tac .vpy .wsgi .xpy,303
+Python console,programming,#3572A5,Blue,Python,,0,,428
+Python traceback,data,#3572A5,Blue,Python,.pytb,1,.pytb,304
+q,programming,#0040cd,Blue,,.q,1,.q,970539067
+Q#,programming,#fed659,Yellow,,.qs,1,.qs,697448245
+QMake,programming,,,,.pro,2,.pro .pri,306
+QML,programming,#44a51c,Green,,.qml,2,.qml .qbs,305
+Qt Script,programming,#00b841,Green,,.qs,1,.qs,558193693
+Quake,programming,#882233,Red,,,0,,375265331
+QuakeC,programming,#975777,Pink,,.qc,1,.qc,472308069
+Quartus Simulation IP,data,#58C42E,Green,,.sip,1,.sip,828144309
+QuickBASIC,programming,#008080,Teal,,.bas,2,.bas .bi,593107205
+Quint,programming,#9d6ce5,Purple,,.qnt,1,.qnt,562056483
+R,programming,#198CE7,Blue,,.r,4,.r .rd .rhistory .rsx,307
+Racket,programming,#3c5caa,Blue,,.rkt,4,.rkt .rktd .rktl .scrbl,316
+Ragel,programming,#9d5200,Orange and brown,,.rl,1,.rl,317
+Raku,programming,#0000fb,Blue,,.6pl,13,.6pl .6pm .nqp .p6 .p6l .p6m .pl .pl6 .pm .pm6 .raku .rakumod .t,283
+RAML,markup,#77d9fb,Blue,,.raml,1,.raml,308
+Rascal,programming,#fffaa0,Yellow,,.rsc,1,.rsc,173616037
+RAScript,programming,#2C97FA,Blue,,.rascript,1,.rascript,601118790
+Raw token data,data,,,,.raw,1,.raw,318
+RBS,data,#701516,Red,Ruby,.rbs,1,.rbs,899227493
+RDoc,prose,#701516,Red,,.rdoc,1,.rdoc,309
+Readline Config,data,,,INI,,0,,538732839
+REALbasic,programming,,,,.rbbas,6,.rbbas .rbfrm .rbmnu .rbres .rbtbar .rbuistate,310
+Reason,programming,#ff5847,Red,,.re,2,.re .rei,869538413
+ReasonLIGO,programming,#ff5847,Red,LigoLANG,.religo,1,.religo,319002153
+Rebol,programming,#358a5b,Green,,.reb,5,.reb .r .r2 .r3 .rebol,319
+Record Jar,data,#0673ba,Blue,,,0,,865765202
+Red,programming,#f50000,Red,,.red,2,.red .reds,320
+Redcode,programming,,,,.cw,1,.cw,321
+Redirect Rules,data,,,,,0,,1020148948
+Redscript,programming,#f44336,Red,,.reds,1,.reds,686691365
+Regular Expression,data,#009a00,Green,,.regexp,2,.regexp .regex,363378884
+Ren'Py,programming,#ff7f7f,Red,,.rpy,1,.rpy,322
+RenderScript,programming,,,,.rs,2,.rs .rsh,323
+ReScript,programming,#ed5051,Red,,.res,2,.res .resi,501875647
+reStructuredText,prose,#141414,Shades of gray,,.rst,4,.rst .rest .rest.txt .rst.txt,419
+REXX,programming,#d90e09,Red,,.rexx,3,.rexx .pprx .rex,311
+Rez,programming,#FFDAB3,Orange and brown,,.r,1,.r,498022874
+Rhai,programming,#FBA63B,Orange and brown,,.rhai,1,.rhai,713228814
+Rich Text Format,markup,,,,.rtf,1,.rtf,51601661
+Ring,programming,#2D54CB,Blue,,.ring,1,.ring,431
+Riot,markup,#A71E49,Pink,,.riot,1,.riot,878396783
+RMarkdown,prose,#198ce7,Blue,,.qmd,2,.qmd .rmd,313
+RobotFramework,programming,#00c0b5,Teal,,.robot,2,.robot .resource,324
+Robots Exclusion Rules,data,,,,,0,,674736065
+Roc,programming,#7c38f5,Purple,,.roc,1,.roc,440182480
+Rocq Prover,programming,#d0b68c,Orange and brown,,.v,2,.v .coq,69
+Roff,markup,#ecdebe,Orange and brown,,.roff,28,.roff .1 .1in .1m .1x .2 .3 .3in .3m .3p .3pm .3qt .3x .4 .5 .6 .7 .8 .9 .l .man .mdoc .me .ms .n .nr .rno .tmac,141
+Roff Manpage,markup,#ecdebe,Orange and brown,Roff,.1,20,.1 .1in .1m .1x .2 .3 .3in .3m .3p .3pm .3qt .3x .4 .5 .6 .7 .8 .9 .man .mdoc,612669833
+RON,data,#a62c00,Orange and brown,,.ron,1,.ron,587855233
+ROS Interface,data,#22314e,Blue,,.msg,3,.msg .action .srv,809230569
+Rouge,programming,#cc0088,Pink,,.rg,1,.rg,325
+RouterOS Script,programming,#DE3941,Red,,.rsc,1,.rsc,592853203
+RPC,programming,,,,.x,1,.x,1031374237
+RPGLE,programming,#2BDE21,Green,,.rpgle,2,.rpgle .sqlrpgle,609977990
+RPM Spec,data,,,,.spec,1,.spec,314
+Ruby,programming,#701516,Red,,.rb,22,.rb .builder .eye .fcgi .gemspec .god .jbuilder .mspec .pluginspec .podspec .prawn .rabl .rake .rbi .rbuild .rbw .rbx .ru .ruby .spec .thor .watchr,326
+RUNOFF,markup,#665a4e,Shades of gray,,.rnh,2,.rnh .rno,315
+Rust,programming,#dea584,Orange and brown,,.rs,2,.rs .rs.in,327
+Sage,programming,,,,.sage,2,.sage .sagews,338
+Sail,programming,#259dd5,Blue,,.sail,1,.sail,1029438153
+Salt,programming,#57bcad,Teal,,.sls,1,.sls,339
+SAS,programming,#B34936,Red,,.sas,1,.sas,328
+Sass,markup,#a53b70,Pink,,.sass,1,.sass,340
+Scala,programming,#c22d40,Red,,.scala,5,.scala .kojo .mill .sbt .sc,341
+Scaml,markup,#bd181a,Red,,.scaml,1,.scaml,342
+Scenic,programming,#fdc700,Yellow,,.scenic,1,.scenic,619814037
+Scheme,programming,#1e4aec,Blue,,.scm,6,.scm .sch .sld .sls .sps .ss,343
+Scilab,programming,#ca0f21,Red,,.sci,3,.sci .sce .tst,344
+SCSS,markup,#c6538c,Pink,,.scss,1,.scss,329
+sed,programming,#64b970,Green,,.sed,1,.sed,847830017
+Self,programming,#0579aa,Blue,,.self,1,.self,345
+SELinux Policy,data,,,,.te,1,.te,880010326
+ShaderLab,programming,#222c37,Shades of gray,,.shader,1,.shader,664257356
+Shell,programming,#89e051,Green,,.sh,16,.sh .bash .bats .cgi .command .fcgi .ksh .pacscript .sbatch .sh.in .slurm .tmux .tool .trigger .zsh .zsh-theme,346
+ShellCheck Config,data,#cecfcb,Shades of gray,,,0,,687511714
+ShellSession,programming,,,,.sh-session,1,.sh-session,347
+Shen,programming,#120F14,Shades of gray,,.shen,1,.shen,348
+Sieve,programming,,,,.sieve,1,.sieve,208976687
+Silverstripe Templates,markup,#005AE1,Blue,,.ss,1,.ss,332108002
+Simple File Verification,data,#C9BFED,Blue,Checksums,.sfv,1,.sfv,735623761
+Singularity,programming,#64E6AD,Green,,,0,,987024632
+SIP,programming,#4E8D83,Teal,,.sip,1,.sip,796891177
+Skip,programming,#dea584,Orange and brown,,.sk,1,.sk,574768600
+Skript,programming,#FF9800,Orange and brown,,.sk,1,.sk,754733364
+Slang,programming,#1fbec9,Teal,,.slang,1,.slang,239357863
+Slash,programming,#007eff,Blue,,.sl,1,.sl,349
+Slice,programming,#003fa2,Blue,,.ice,1,.ice,894641667
+Slim,markup,#2b2b2b,Shades of gray,,.slim,1,.slim,350
+Slint,markup,#2379F4,Blue,,.slint,1,.slint,119900149
+Smali,programming,,,,.smali,1,.smali,351
+Smalltalk,programming,#596706,Yellow,,.st,2,.st .cs,352
+Smarty,programming,#f0c040,Orange and brown,,.tpl,1,.tpl,353
+Smithy,programming,#c44536,Red,,.smithy,1,.smithy,1027892786
+SmPL,programming,#c94949,Red,,.cocci,1,.cocci,164123055
+SMT,programming,,,,.smt2,3,.smt2 .smt .z3,330
+Snakemake,programming,#419179,Green,Python,.smk,2,.smk .snakefile,151241392
+Solidity,programming,#AA6746,Orange and brown,,.sol,1,.sol,237469032
+Soong,data,,,,,0,,222900098
+SourcePawn,programming,#f69e1d,Orange and brown,,.sp,2,.sp .inc,354
+SPARQL,data,#0C4597,Blue,,.sparql,2,.sparql .rq,331
+SpiceDB Schema,data,#a5318a,Pink,,.zed,1,.zed,864005057
+Spline Font Database,data,,,,.sfd,1,.sfd,767169629
+SQF,programming,#3F3F3F,Shades of gray,,.sqf,2,.sqf .hqf,332
+SQL,data,#e38c00,Orange and brown,,.sql,8,.sql .ddl .inc .mysql .prc .tab .udf .viw,333
+SQLPL,programming,#e38c00,Orange and brown,,.sql,2,.sql .db2,334
+Squirrel,programming,#800000,Red,,.nut,1,.nut,355
+SRecode Template,markup,#348a34,Green,,.srt,1,.srt,335
+SSH Config,data,,,INI,,0,,554920715
+Stan,programming,#b2011d,Red,,.stan,1,.stan,356
+Standard ML,programming,#dc566d,Red,,.ml,4,.ml .fun .sig .sml,357
+STAR,data,,,,.star,1,.star,424510560
+Starlark,programming,#76d275,Green,,.bzl,3,.bzl .MODULE.bazel .star,960266174
+Stata,programming,#1a5f91,Blue,,.do,7,.do .ado .doh .ihlp .mata .matah .sthlp,358
+STEP,data,,,,.step,2,.step .stp,32760317
+STL,data,#373b5e,Blue,,.stl,1,.stl,455361735
+STON,data,,,Smalltalk,.ston,1,.ston,336
+StringTemplate,markup,#3fb34f,Green,,.st,1,.st,89855901
+Stylus,markup,#ff6347,Red,,.styl,1,.styl,359
+SubRip Text,data,#9e0101,Red,,.srt,1,.srt,360
+SugarSS,markup,#2fcc9f,Green,,.sss,1,.sss,826404698
+SuperCollider,programming,#46390b,Yellow,,.sc,2,.sc .scd,361
+SurrealQL,programming,#ff00a0,Pink,,.surql,1,.surql,735141027
+Survex data,data,#ffcc99,Orange and brown,,.svx,1,.svx,24470517
+Svelte,markup,#ff3e00,Red,,.svelte,1,.svelte,928734530
+SVG,data,#ff9900,Orange and brown,,.svg,1,.svg,337
+Sway,programming,#00F58C,Green,,.sw,1,.sw,271471144
+Sweave,prose,#198ce7,Blue,,.rnw,1,.rnw,558779190
+Swift,programming,#F05138,Red,,.swift,1,.swift,362
+SWIG,programming,,,,.i,3,.i .swg .swig,1066250075
+SysML,programming,#3F51B5,Blue,,.sysml,1,.sysml,627066216
+SystemVerilog,programming,#DAE1C2,Green,,.sv,3,.sv .svh .vh,363
+Tact,programming,#48b5ff,Blue,,.tact,1,.tact,606708469
+Talon,programming,#333333,Shades of gray,,.talon,1,.talon,959889508
+Tape,programming,,,,.tape,1,.tape,516874200
+Tcl,programming,#e4cc98,Orange and brown,,.tcl,6,.tcl .adp .sdc .tcl.in .tm .xdc,367
+Tcsh,programming,,,Shell,.tcsh,2,.tcsh .csh,368
+Tea,markup,,,,.tea,1,.tea,370
+Teal,programming,#00B1BC,Teal,,.tl,1,.tl,719038619
+templ,markup,#66D0DD,Teal,,.templ,1,.templ,795579337
+Terra,programming,#00004c,Blue,,.t,1,.t,371
+Terraform Template,markup,#7b42bb,Purple,HCL,.tftpl,1,.tftpl,856832701
+TeX,markup,#3D6117,Green,,.tex,14,.tex .aux .bbx .cbx .cls .dtx .ins .lbx .ltx .mkii .mkiv .mkvi .sty .toc,369
+Texinfo,prose,,,,.texinfo,3,.texinfo .texi .txi,988020015
+Text,prose,,,,.txt,5,.txt .fr .nb .ncl .no,372
+TextGrid,data,#c8506d,Red,,.TextGrid,1,.TextGrid,965696054
+Textile,prose,#ffe7ac,Orange and brown,,.textile,1,.textile,373
+TextMate Properties,data,#df66e4,Pink,,,0,,981795023
+Thrift,programming,#D12127,Red,,.thrift,1,.thrift,374
+TI Program,programming,#A0AA87,Green,,.8xp,2,.8xp .8xp.txt,422
+TL-Verilog,programming,#C40023,Red,,.tlv,1,.tlv,118656070
+TLA,programming,#4b0079,Purple,,.tla,1,.tla,364
+TMDL,data,#f0c913,Yellow,,.tmdl,1,.tmdl,769162295
+Toit,programming,#c2c9fb,Blue,,.toit,1,.toit,356554395
+Tolk,programming,#30A1F5,Blue,,.tolk,1,.tolk,678673060
+TOML,data,#9c4221,Orange and brown,,.toml,2,.toml .toml.example,365
+Tor Config,data,#59316b,Purple,,,0,,1016912802
+Tree-sitter Query,data,#8ea64c,Green,,.scm,1,.scm,436081647
+TSPLIB data,data,,,,.tsp,1,.tsp,89289301
+TSQL,programming,#e38c00,Orange and brown,,.sql,1,.sql,918334941
+TSRX,programming,#6f00ff,Purple,,.tsrx,1,.tsrx,647519071
+TSV,data,#237346,Green,,.tsv,2,.tsv .vcf,1035892117
+TSX,programming,#3178c6,Blue,TypeScript,.tsx,1,.tsx,94901924
+Turing,programming,#cf142b,Red,,.t,2,.t .tu,375
+Turtle,data,,,,.ttl,1,.ttl,376
+Twig,markup,#c1d026,Yellow,,.twig,1,.twig,377
+TXL,programming,#0178b8,Blue,,.txl,1,.txl,366
+Type Language,data,,,,.tl,1,.tl,632765617
+TypeScript,programming,#3178c6,Blue,,.ts,3,.ts .cts .mts,378
+TypeSpec,programming,#4A3665,Purple,,.tsp,1,.tsp,952272597
+Typst,programming,#239dad,Teal,,.typ,1,.typ,704730682
+ucode,programming,#00b8d4,Teal,,.uc,1,.uc,365454253
+Uiua,programming,#c87dff,Purple,,.ua,1,.ua,52486065
+Unified Parallel C,programming,#4e3617,Orange and brown,C,.upc,1,.upc,379
+Unity3D Asset,data,#222c37,Shades of gray,,.anim,8,.anim .asset .mask .mat .meta .prefab .unity .wlt,380
+Unix Assembly,programming,,,Assembly,.s,2,.s .ms,120
+Uno,programming,#9933cc,Purple,,.uno,1,.uno,381
+UnrealScript,programming,#a54c4d,Red,,.uc,1,.uc,382
+Untyped Plutus Core,programming,#36adbd,Teal,,.uplc,1,.uplc,1061635506
+UrWeb,programming,#ccccee,Blue,,.ur,2,.ur .urs,383
+V,programming,#4f87c4,Blue,,.v,1,.v,603371597
+Vala,programming,#a56de2,Purple,,.vala,2,.vala .vapi,386
+Valve Data Format,data,#f26025,Orange and brown,,.vdf,2,.vdf .vmf,544060961
+VBA,programming,#867db1,Blue,,.bas,4,.bas .cls .frm .vba,399230729
+VBScript,programming,#15dcdc,Teal,,.vbs,1,.vbs,408016005
+vCard,data,#ee2647,Red,,.vcf,1,.vcf,851476558
+VCL,programming,#148AA8,Teal,,.vcl,1,.vcl,384
+Velocity Template Language,markup,#507cff,Blue,,.vtl,1,.vtl,292377326
+Vento,markup,#ff0080,Pink,,.vto,1,.vto,757053899
+Verilog,programming,#b2b7f8,Blue,,.v,2,.v .veo,387
+Verse,programming,#518ef8,Blue,,.verse,1,.verse,180832205
+Veryl,programming,#27a357,Green,,.veryl,1,.veryl,735748450
+Vespa Schema Definition,data,#61D790,Green,,.sd,1,.sd,587879709
+VHDL,programming,#adb2cb,Blue,,.vhdl,8,.vhdl .vhd .vhf .vhi .vho .vhs .vht .vhw,385
+Vim Help File,prose,#199f4b,Green,,.txt,1,.txt,508563686
+Vim script,programming,#199f4b,Green,,.vim,4,.vim .vba .vimrc .vmb,388
+Vim Snippet,markup,#199f4b,Green,,.snip,3,.snip .snippet .snippets,81265970
+Vim9 Script,programming,#007030,Green,,.vim,2,.vim .vim9,534204182
+Visual Basic .NET,programming,#945db7,Purple,,.vb,2,.vb .vbhtml,389
+Visual Basic 6.0,programming,#2c6353,Green,,.bas,5,.bas .cls .ctl .Dsr .frm,679594952
+Volt,programming,#1F1F1F,Shades of gray,,.volt,1,.volt,390
+Vue,markup,#41b883,Green,,.vue,1,.vue,391
+Vyper,programming,#9F4CF2,Purple,,.vy,1,.vy,1055641948
+Wavefront Material,data,,,,.mtl,1,.mtl,392
+Wavefront Object,data,,,,.obj,1,.obj,393
+WDL,programming,#42f1f4,Teal,,.wdl,1,.wdl,374521672
+Web Ontology Language,data,#5b70bd,Blue,,.owl,1,.owl,394
+WebAssembly,programming,#04133b,Blue,,.wast,2,.wast .wat,956556503
+WebAssembly Interface Type,data,#6250e7,Blue,,.wit,1,.wit,134534086
+WebIDL,programming,,,,.webidl,1,.webidl,395
+WebVTT,data,,,,.vtt,1,.vtt,658679714
+WESL,programming,#0391e3,Blue,,.wesl,1,.wesl,858810660
+Wget Config,data,,,INI,,0,,668457123
+WGSL,programming,#1a5e9a,Blue,,.wgsl,1,.wgsl,836605993
+Whiley,programming,#d5c397,Orange and brown,,.whiley,1,.whiley,888779559
+Wikitext,prose,#fc5757,Red,,.mediawiki,3,.mediawiki .wiki .wikitext,228
+Win32 Message File,data,,,,.mc,1,.mc,950967261
+Windows Registry Entries,data,#52d5ff,Teal,,.reg,1,.reg,969674868
+wisp,programming,#7582D1,Blue,,.wisp,1,.wisp,420
+Witcher Script,programming,#ff0000,Red,,.ws,1,.ws,686821385
+Wolfram Language,programming,#dd1100,Red,,.mathematica,10,.mathematica .cdf .m .ma .mt .nb .nbp .wl .wls .wlt,224
+Wollok,programming,#a23738,Red,,.wlk,1,.wlk,632745969
+World of Warcraft Addon Data,data,#f7e43f,Yellow,,.toc,1,.toc,396
+Wren,programming,#383838,Shades of gray,,.wren,1,.wren,713580619
+X BitMap,data,,,C,.xbm,1,.xbm,782911107
+X Font Directory Index,data,,,,,0,,208700028
+X PixMap,data,,,C,.xpm,2,.xpm .pm,781846279
+X10,programming,#4B6BEF,Blue,,.x10,1,.x10,397
+xBase,programming,#403a40,Shades of gray,,.prg,3,.prg .ch .prw,421
+XC,programming,#99DA07,Green,,.xc,1,.xc,398
+XCompose,data,,,,,0,,225167241
+Xmake,programming,#22a079,Green,,,0,,225223071
+XML,data,#0060ac,Blue,,.xml,113,.xml .adml .admx .ant .axaml .axml .builds .ccproj .ccxml .clixml .cproject .cscfg .csdef .csl .csproj .ct .depproj .dita .ditamap .ditaval .dll.config .dotsettings .filters .fsproj .fxml .glade .gml .gmx .gpx .grxml .gst .hzp .icls .iml .ivy .jelly .jsproj .kml .launch .mdpolicy .meta4 .mjml .mm .mod .mojo .mxml .natvis .ncl .ndproj .nproj .nuspec .odd .osm .pkgproj .pluginspec .proj .props .ps1xml .psc1 .pt .pubxml .qhelp .rbxmx .rdf .res .resx .rs .rss .sch .scxml .sfproj .shproj .slnx .srdf .storyboard .sublime-snippet .sw .targets .tml .ts .tsx .typ .ui .urdf .ux .vbproj .vcxproj .vsixmanifest .vssettings .vstemplate .vxml .wixproj .workflow .wsb .wsdl .wsf .wxi .wxl .wxs .x3d .xacro .xaml .xib .xlf .xliff .xmi .xml.dist .xmp .xproj .xsd .xspec .xul .zcml,399
+XML Property List,data,#0060ac,Blue,XML,.plist,7,.plist .stTheme .tmCommand .tmLanguage .tmPreferences .tmSnippet .tmTheme,75622871
+Xojo,programming,#81bd41,Green,,.xojo_code,6,.xojo_code .xojo_menu .xojo_report .xojo_script .xojo_toolbar .xojo_window,405
+Xonsh,programming,#285EEF,Blue,,.xsh,1,.xsh,614078284
+XPages,data,,,,.xsp-config,2,.xsp-config .xsp.metadata,400
+XProc,programming,,,,.xpl,2,.xpl .xproc,401
+XQuery,programming,#5232e7,Blue,,.xquery,5,.xquery .xq .xql .xqm .xqy,402
+XS,programming,,,,.xs,1,.xs,403
+XSLT,programming,#EB8CEB,Pink,,.xslt,2,.xslt .xsl,404
+Xtend,programming,#24255d,Blue,,.xtend,1,.xtend,406
+Yacc,programming,#4B6C4B,Green,,.y,3,.y .yacc .yy,409
+YAML,data,#cb171e,Red,,.yml,10,.yml .mir .reek .rviz .sublime-syntax .syntax .yaml .yaml-tmlanguage .yaml.sed .yml.mysql,407
+YANG,data,,,,.yang,1,.yang,408
+YARA,programming,#220000,Red,,.yar,2,.yar .yara,805122868
+YASnippet,markup,#32AB90,Teal,,.yasnippet,1,.yasnippet,378760102
+Yul,programming,#794932,Orange and brown,,.yul,1,.yul,237469033
+ZAP,programming,#0d665e,Teal,,.zap,2,.zap .xzap,952972794
+Zeek,programming,,,,.zeek,2,.zeek .bro,40
+ZenScript,programming,#00BCD1,Teal,,.zs,1,.zs,494938890
+Zephir,programming,#118f9e,Teal,,.zep,1,.zep,410
+Zig,programming,#ec915c,Orange and brown,,.zig,2,.zig .zig.zon,646424281
+ZIL,programming,#dc75e5,Pink,,.zil,2,.zil .mud,973483626
+Zimpl,programming,#d67711,Orange and brown,,.zimpl,3,.zimpl .zmpl .zpl,411
+Zmodel,data,#ff7100,Orange and brown,,.zmodel,1,.zmodel,803760908

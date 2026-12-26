@@ -1,0 +1,1792 @@
+extension,language,is_primary,languages_sharing
+.1,Roff,false,2
+.1,Roff Manpage,true,2
+.1in,Roff,false,2
+.1in,Roff Manpage,false,2
+.1m,Roff,false,2
+.1m,Roff Manpage,false,2
+.1x,Roff,false,2
+.1x,Roff Manpage,false,2
+.2,Roff,false,2
+.2,Roff Manpage,false,2
+.2da,2-Dimensional Array,true,1
+.3,Roff,false,2
+.3,Roff Manpage,false,2
+.3in,Roff,false,2
+.3in,Roff Manpage,false,2
+.3m,Roff,false,2
+.3m,Roff Manpage,false,2
+.3p,Roff,false,2
+.3p,Roff Manpage,false,2
+.3pm,Roff,false,2
+.3pm,Roff Manpage,false,2
+.3qt,Roff,false,2
+.3qt,Roff Manpage,false,2
+.3x,Roff,false,2
+.3x,Roff Manpage,false,2
+.4,Roff,false,2
+.4,Roff Manpage,false,2
+.4DForm,JSON,false,1
+.4DProject,JSON,false,1
+.4dm,4D,true,1
+.4gl,Genero 4gl,true,1
+.4th,Forth,false,1
+.5,Roff,false,2
+.5,Roff Manpage,false,2
+.6,Roff,false,2
+.6,Roff Manpage,false,2
+.6pl,Raku,true,1
+.6pm,Raku,false,1
+.7,Roff,false,2
+.7,Roff Manpage,false,2
+.8,Roff,false,2
+.8,Roff Manpage,false,2
+.8xp,TI Program,true,1
+.8xp.txt,TI Program,false,1
+.9,Roff,false,2
+.9,Roff Manpage,false,2
+.Dsr,Visual Basic 6.0,false,1
+.JSON-tmLanguage,JSON,false,1
+.MODULE.bazel,Starlark,false,1
+.OutJob,Altium Designer,true,1
+.PcbDoc,Altium Designer,false,1
+.PrjPCB,Altium Designer,false,1
+.SchDoc,Altium Designer,false,1
+.TextGrid,TextGrid,true,1
+._coffee,CoffeeScript,false,1
+._js,JavaScript,false,1
+._ls,LiveScript,false,1
+.a51,Assembly,false,1
+.abap,ABAP,true,1
+.abnf,ABNF,true,1
+.action,ROS Interface,false,1
+.ada,Ada,false,1
+.adb,Ada,true,1
+.adml,XML,false,1
+.admx,XML,false,1
+.ado,Stata,false,1
+.adoc,AsciiDoc,false,1
+.adp,Tcl,false,1
+.ads,Ada,false,1
+.afm,Adobe Font Metrics,true,1
+.agc,Apollo Guidance Computer,true,1
+.agda,Agda,true,1
+.ah1,AutoHotkey,false,1
+.ah2,AutoHotkey,false,1
+.ahk,AutoHotkey,true,1
+.ahkl,AutoHotkey,false,1
+.aidl,AIDL,true,1
+.aj,AspectJ,true,1
+.ak,Aiken,true,1
+.al,AL,true,2
+.al,Perl,false,2
+.aleo,Aleo,true,1
+.alg,ALGOL,true,1
+.als,Alloy,true,1
+.ampl,AMPL,true,1
+.angelscript,AngelScript,false,1
+.anim,Unity3D Asset,true,1
+.ant,XML,false,1
+.antlers.html,Antlers,true,1
+.antlers.php,Antlers,false,1
+.antlers.xml,Antlers,false,1
+.apacheconf,ApacheConf,true,1
+.apex,Apex,false,1
+.apib,API Blueprint,true,1
+.apl,APL,true,1
+.app,Erlang,false,1
+.app.src,Erlang,false,1
+.applescript,AppleScript,true,1
+.arc,Arc,true,1
+.arpa,DNS Zone,false,1
+.arr,Pyret,true,1
+.as,ActionScript,true,2
+.as,AngelScript,true,2
+.asax,ASP.NET,true,1
+.asc,AGS Script,true,3
+.asc,AsciiDoc,false,3
+.asc,Public Key,true,3
+.asciidoc,AsciiDoc,true,1
+.ascx,ASP.NET,false,1
+.asd,Common Lisp,false,1
+.asddls,ABAP CDS,true,1
+.ash,AGS Script,false,2
+.ash,KoLmafia ASH,true,2
+.ashx,ASP.NET,false,1
+.asl,ASL,true,1
+.asm,Assembly,true,3
+.asm,HLASM,true,3
+.asm,Motorola 68K Assembly,true,3
+.asmx,ASP.NET,false,1
+.asn,ASN.1,true,1
+.asn1,ASN.1,false,1
+.asp,Classic ASP,true,1
+.aspx,ASP.NET,false,1
+.asset,Unity3D Asset,false,1
+.astro,Astro,true,1
+.asy,Asymptote,true,2
+.asy,LTspice Symbol,true,2
+.au3,AutoIt,true,1
+.aug,Augeas,true,1
+.auk,Awk,false,1
+.aux,TeX,false,1
+.avdl,Avro IDL,true,1
+.avs,AviSynth,true,1
+.avsc,JSON,false,1
+.avsi,AviSynth,false,1
+.aw,PHP,false,1
+.awk,Awk,true,1
+.axaml,XML,false,1
+.axd,ASP.NET,false,1
+.axi,NetLinx,false,1
+.axi.erb,NetLinx+ERB,false,1
+.axml,XML,false,1
+.axs,NetLinx,true,1
+.axs.erb,NetLinx+ERB,true,1
+.b,B,true,3
+.b,Brainfuck,true,3
+.b,Limbo,true,3
+.bal,Ballerina,true,1
+.baml,BAML,true,1
+.bas,B4X,true,7
+.bas,BASIC,true,7
+.bas,BBC BASIC,true,7
+.bas,FreeBASIC,false,7
+.bas,QuickBASIC,true,7
+.bas,VBA,true,7
+.bas,Visual Basic 6.0,true,7
+.bash,Shell,false,1
+.bat,Batchfile,true,1
+.bats,Shell,false,1
+.bb,BitBake,true,3
+.bb,BlitzBasic,true,3
+.bb,Clojure,false,3
+.bbappend,BitBake,false,1
+.bbclass,BitBake,false,1
+.bbcode,BBCode,true,1
+.bbx,TeX,false,1
+.bdf,Glyph Bitmap Distribution Format,true,1
+.bdy,PLSQL,false,1
+.be,Berry,true,1
+.befunge,Befunge,true,1
+.bend,Bend,true,1
+.bf,Beef,true,4
+.bf,Befunge,false,4
+.bf,Brainfuck,false,4
+.bf,HyPhy,true,4
+.bi,FreeBASIC,true,2
+.bi,QuickBASIC,false,2
+.bib,BibTeX,true,1
+.bibtex,BibTeX,false,1
+.bicep,Bicep,true,1
+.bicepparam,Bicep,false,1
+.bison,Bison,true,1
+.blade,Blade,true,1
+.blade.php,Blade,false,1
+.blp,Blueprint,true,1
+.bmx,BlitzMax,true,1
+.bones,JavaScript,false,1
+.boo,Boo,true,1
+.boot,Clojure,false,1
+.bpl,Boogie,true,1
+.bqn,BQN,true,1
+.brd,Eagle,false,2
+.brd,KiCad Legacy Layout,true,2
+.bro,Zeek,false,1
+.brs,Brightscript,true,1
+.bru,Bru,true,1
+.bs,Bikeshed,true,3
+.bs,Bluespec BH,true,3
+.bs,BrighterScript,true,3
+.bsl,1C Enterprise,true,1
+.bst,BibTeX Style,true,2
+.bst,BuildStream,true,2
+.bsv,Bluespec,true,1
+.builder,Ruby,false,1
+.builds,XML,false,1
+.bzl,Starlark,true,1
+.c,C,true,1
+.c++,C++,false,1
+.c++-objdump,Cpp-ObjDump,false,1
+.c++objdump,Cpp-ObjDump,false,1
+.c-objdump,C-ObjDump,true,1
+.c3,C3,true,1
+.cabal,Cabal Config,true,1
+.caddyfile,Caddyfile,true,1
+.cairo,Cairo,true,2
+.cairo,Cairo Zero,true,2
+.cake,C#,false,2
+.cake,CoffeeScript,false,2
+.capnp,Cap'n Proto,true,1
+.carbon,Carbon,true,1
+.cats,C,false,1
+.cbl,COBOL,false,1
+.cbx,TeX,false,1
+.cc,C++,false,1
+.ccp,COBOL,false,1
+.ccproj,XML,false,1
+.ccxml,XML,false,1
+.cdc,Cadence,true,1
+.cdf,Wolfram Language,false,1
+.cds,CAP CDS,true,1
+.cedar,Cedar,true,1
+.ceylon,Ceylon,true,1
+.cfc,ColdFusion CFC,true,1
+.cfg,HAProxy,true,2
+.cfg,INI,false,2
+.cfm,ColdFusion,true,1
+.cfml,ColdFusion,false,1
+.cgi,Perl,false,3
+.cgi,Python,false,3
+.cgi,Shell,false,3
+.cginc,HLSL,false,1
+.ch,Charity,true,2
+.ch,xBase,false,2
+.chem,Pic,false,1
+.chpl,Chapel,true,1
+.chs,C2hs Haskell,true,1
+.cil,CIL,true,1
+.circom,Circom,true,1
+.cirru,Cirru,true,1
+.cj,Cangjie,true,1
+.cjs,JavaScript,false,1
+.cjsx,CoffeeScript,false,1
+.ck,ChucK,true,1
+.cl,Common Lisp,false,3
+.cl,Cool,true,3
+.cl,OpenCL,true,3
+.cl2,Clojure,false,1
+.clar,Clarity,true,1
+.click,Click,true,1
+.clixml,XML,false,1
+.clj,Clojure,true,1
+.cljc,Clojure,false,1
+.cljs,Clojure,false,1
+.cljs.hl,Clojure,false,1
+.cljscm,Clojure,false,1
+.cljx,Clojure,false,1
+.clle,CLLE,true,1
+.clp,CLIPS,true,2
+.clp,CLLE,false,2
+.cls,Apex,true,6
+.cls,ObjectScript,true,6
+.cls,OpenEdge ABL,false,6
+.cls,TeX,false,6
+.cls,VBA,false,6
+.cls,Visual Basic 6.0,false,6
+.clue,Clue,true,1
+.clw,Clarion,true,1
+.cmake,CMake,true,1
+.cmake.in,CMake,false,1
+.cmd,Batchfile,false,1
+.cmp,Gerber Image,false,1
+.cnc,G-code,false,1
+.cnf,INI,false,1
+.cob,COBOL,true,1
+.cobol,COBOL,false,1
+.cocci,SmPL,true,1
+.code-snippets,JSON with Comments,false,1
+.code-workspace,JSON with Comments,false,1
+.coffee,CoffeeScript,true,1
+.coffee.erb,CoffeeScript,false,1
+.coffee.md,Literate CoffeeScript,false,1
+.com,DIGITAL Command Language,true,1
+.command,Shell,false,1
+.compact,Compact,true,1
+.conll,CoNLL-U,false,1
+.conllu,CoNLL-U,true,1
+.container,INI,false,1
+.containerfile,Dockerfile,false,1
+.cook,Cooklang,true,1
+.coq,Rocq Prover,false,1
+.cp,C++,false,2
+.cp,Component Pascal,true,2
+.cpp,C++,true,1
+.cpp-objdump,Cpp-ObjDump,false,1
+.cppm,C++,false,1
+.cppobjdump,Cpp-ObjDump,true,1
+.cproject,XML,false,1
+.cps,Component Pascal,false,1
+.cpy,COBOL,false,1
+.cql,CQL,true,1
+.cr,Crystal,true,1
+.crc32,Checksums,true,1
+.creole,Creole,true,1
+.cs,C#,true,2
+.cs,Smalltalk,false,2
+.cs.pp,C#,false,1
+.csc,GSC,false,1
+.cscfg,XML,false,1
+.csd,Csound Document,true,1
+.csdef,XML,false,1
+.csh,Tcsh,false,1
+.cshtml,HTML+Razor,true,1
+.csl,Kusto,true,2
+.csl,XML,false,2
+.cson,CSON,true,1
+.csproj,XML,false,1
+.css,CSS,true,1
+.csv,CSV,true,1
+.csx,C#,false,1
+.ct,XML,false,1
+.ctl,Visual Basic 6.0,false,1
+.ctp,PHP,false,1
+.cts,TypeScript,false,1
+.cu,Cuda,true,1
+.cue,CUE,true,2
+.cue,Cue Sheet,true,2
+.cuh,Cuda,false,1
+.curry,Curry,true,1
+.cw,Redcode,true,1
+.cwl,Common Workflow Language,true,1
+.cxx,C++,false,1
+.cxx-objdump,Cpp-ObjDump,false,1
+.cy,Cycript,true,1
+.cylc,Cylc,true,1
+.cyp,Cypher,true,1
+.cypher,Cypher,false,1
+.d,D,true,3
+.d,DTrace,true,3
+.d,Makefile,false,3
+.d-objdump,D-ObjDump,true,1
+.d2,D2,true,1
+.dae,COLLADA,true,1
+.darcspatch,Darcs Patch,true,1
+.dart,Dart,true,1
+.das,Daslang,true,1
+.dats,ATS,true,1
+.dax,DAX,true,1
+.db2,SQLPL,false,1
+.dcl,Clean,false,1
+.ddl,PLSQL,false,2
+.ddl,SQL,false,2
+.decls,BlitzBasic,false,1
+.depproj,XML,false,1
+.desktop,desktop,true,1
+.desktop.in,desktop,false,1
+.dfm,Pascal,false,1
+.dfy,Dafny,true,1
+.dhall,Dhall,true,1
+.di,D,false,1
+.diff,Diff,true,1
+.dircolors,dircolors,true,1
+.dita,XML,false,1
+.ditamap,XML,false,1
+.ditaval,XML,false,1
+.djs,Dogescript,true,1
+.dll.config,XML,false,1
+.dlm,IDL,false,1
+.dm,DM,true,1
+.dml,Device Modeling Language,true,1
+.do,Stata,true,1
+.dockerfile,Dockerfile,true,1
+.dof,INI,false,1
+.doh,Stata,false,1
+.dot,Graphviz (DOT),true,1
+.dotsettings,XML,false,1
+.dpatch,Darcs Patch,false,1
+.dpr,Pascal,false,1
+.druby,Mirah,true,1
+.dsc,Debian Package Control File,true,2
+.dsc,DenizenScript,true,2
+.dsl,ASL,false,1
+.dsp,Faust,true,2
+.dsp,Microsoft Developer Studio Project,true,2
+.dtx,TeX,false,1
+.duby,Mirah,false,1
+.dwl,DataWeave,true,1
+.dyalog,APL,false,1
+.dyl,Dylan,false,1
+.dylan,Dylan,true,1
+.dzn,MiniZinc Data,true,1
+.e,E,true,3
+.e,Eiffel,true,3
+.e,Euphoria,true,3
+.eam.fs,Formatted,false,1
+.eb,Easybuild,true,1
+.ebnf,EBNF,true,1
+.ebuild,Gentoo Ebuild,true,1
+.ec,EasyCrypt,true,2
+.ec,eC,true,2
+.ecl,ECL,true,2
+.ecl,ECLiPSe,true,2
+.eclass,Gentoo Eclass,true,1
+.eclxml,ECL,false,1
+.ecr,HTML+ECR,true,1
+.ect,EJS,false,1
+.edc,Edje Data Collection,true,1
+.edge,Edge,true,1
+.edgeql,EdgeQL,true,1
+.editorconfig,EditorConfig,true,1
+.edn,edn,true,1
+.eh,eC,false,1
+.ejs,EJS,true,1
+.ejs.t,EJS,false,1
+.el,Emacs Lisp,true,1
+.eld,Emacs Lisp,false,1
+.eliom,OCaml,false,1
+.eliomi,OCaml,false,1
+.elm,Elm,true,1
+.elv,Elvish,true,1
+.em,EmberScript,true,1
+.emacs,Emacs Lisp,false,1
+.emacs.desktop,Emacs Lisp,false,1
+.emberscript,EmberScript,false,1
+.eml,E-mail,true,1
+.env,Dotenv,true,1
+.epj,Ecere Projects,true,1
+.eps,PostScript,false,1
+.epsi,PostScript,false,1
+.eq,EQ,true,1
+.erb,HTML+ERB,true,1
+.erb.deface,HTML+ERB,false,1
+.erl,Erlang,true,1
+.es,Erlang,false,2
+.es,JavaScript,false,2
+.es6,JavaScript,false,1
+.escript,Erlang,false,1
+.esdl,EdgeQL,false,1
+.ets,ArkTS,true,1
+.ex,Elixir,true,2
+.ex,Euphoria,false,2
+.exs,Elixir,false,1
+.eye,Ruby,false,1
+.f,Filebench WML,true,3
+.f,Forth,false,3
+.f,Fortran,true,3
+.f03,Fortran Free Form,false,1
+.f08,Fortran Free Form,false,1
+.f77,Fortran,false,1
+.f90,Fortran Free Form,true,1
+.f95,Fortran Free Form,false,1
+.factor,Factor,true,1
+.fan,Fantom,true,1
+.fancypack,Fancy,false,1
+.fbs,FlatBuffers,true,1
+.fcgi,Lua,false,6
+.fcgi,Perl,false,6
+.fcgi,PHP,false,6
+.fcgi,Python,false,6
+.fcgi,Ruby,false,6
+.fcgi,Shell,false,6
+.fea,OpenType Feature File,true,1
+.feature,Gherkin,true,1
+.filters,XML,false,1
+.fir,FIRRTL,true,1
+.fish,fish,true,1
+.flex,JFlex,true,1
+.flf,FIGlet Font,true,1
+.flix,Flix,true,1
+.flux,FLUX,false,1
+.fnc,PLSQL,false,1
+.fnl,Fennel,true,1
+.for,Formatted,true,3
+.for,Forth,false,3
+.for,Fortran,false,3
+.forth,Forth,false,1
+.fp,GLSL,false,1
+.fpp,Fortran,false,2
+.fpp,FPP,true,2
+.fppi,FPP,false,1
+.fr,Forth,false,3
+.fr,Frege,true,3
+.fr,Text,false,3
+.frag,GLSL,false,2
+.frag,JavaScript,false,2
+.frg,GLSL,false,1
+.frm,INI,false,3
+.frm,VBA,false,3
+.frm,Visual Basic 6.0,false,3
+.frt,Forth,false,1
+.fs,F#,true,4
+.fs,Filterscript,true,4
+.fs,Forth,false,4
+.fs,GLSL,false,4
+.fsh,GLSL,false,1
+.fshader,GLSL,false,1
+.fsi,F#,false,1
+.fsproj,XML,false,1
+.fst,F*,true,1
+.fsti,F*,false,1
+.fsx,F#,false,1
+.fth,Forth,true,1
+.ftl,Fluent,true,2
+.ftl,FreeMarker,true,2
+.ftlh,FreeMarker,false,1
+.fun,Standard ML,false,1
+.fut,Futhark,true,1
+.fx,FLUX,true,2
+.fx,HLSL,false,2
+.fxh,HLSL,false,1
+.fxml,XML,false,1
+.fy,Fancy,true,1
+.g,G-code,true,2
+.g,GAP,true,2
+.g4,ANTLR,true,1
+.gaml,GAML,true,1
+.gap,GAP,false,1
+.gawk,Awk,false,1
+.gbl,Gerber Image,false,1
+.gbo,Gerber Image,false,1
+.gbp,Gerber Image,false,1
+.gbr,Gerber Image,true,1
+.gbs,Gerber Image,false,1
+.gco,G-code,false,1
+.gcode,G-code,false,1
+.gd,GAP,false,2
+.gd,GDScript,true,2
+.gdb,GDB,true,1
+.gdbinit,GDB,false,1
+.gdnlib,Godot Resource,true,1
+.gdns,Godot Resource,false,1
+.gdshader,GDShader,true,1
+.gdshaderinc,GDShader,false,1
+.ged,GEDCOM,true,1
+.gemspec,Ruby,false,1
+.geo,GLSL,false,1
+.geojson,JSON,false,1
+.geom,GLSL,false,1
+.gf,Grammatical Framework,true,1
+.gi,GAP,false,1
+.gitconfig,Git Config,true,1
+.gitignore,Ignore List,true,1
+.gjs,Glimmer JS,true,1
+.gko,Gerber Image,false,1
+.glade,XML,false,1
+.gleam,Gleam,true,1
+.glf,Glyph,true,1
+.glsl,GLSL,true,1
+.glslf,GLSL,false,1
+.glslv,GLSL,false,1
+.gltf,JSON,false,1
+.glyphs,OpenStep Property List,false,1
+.gmi,Gemini,true,1
+.gml,Game Maker Language,true,4
+.gml,Gerber Image,false,4
+.gml,Graph Modeling Language,true,4
+.gml,XML,false,4
+.gms,GAMS,true,1
+.gmx,XML,false,1
+.gn,GN,true,1
+.gni,GN,false,1
+.gno,Gno,true,1
+.gnu,Gnuplot,false,1
+.gnuplot,Gnuplot,false,1
+.go,Go,true,1
+.god,Ruby,false,1
+.gohtml,Go Template,true,1
+.golo,Golo,true,1
+.goose,Goose,true,1
+.gotmpl,Go Template,false,1
+.gp,Gnuplot,true,1
+.gpb,Gerber Image,false,1
+.gpt,Gerber Image,false,1
+.gpx,XML,false,1
+.gql,GraphQL,false,1
+.grace,Grace,true,1
+.gradle,Gradle,true,1
+.gradle.kts,Gradle Kotlin DSL,true,1
+.graphql,GraphQL,true,1
+.graphqls,GraphQL,false,1
+.groovy,Groovy,true,1
+.grt,Groovy,false,1
+.grxml,XML,false,1
+.gs,Genie,true,4
+.gs,GLSL,false,4
+.gs,Gosu,true,4
+.gs,JavaScript,false,4
+.gsc,GSC,true,1
+.gsh,GSC,false,1
+.gshader,GLSL,false,1
+.gsp,Groovy Server Pages,true,1
+.gst,Gosu,false,2
+.gst,XML,false,2
+.gsx,Gosu,false,1
+.gtkrc,GtkRC,true,1
+.gtl,Gerber Image,false,1
+.gto,Gerber Image,false,1
+.gtp,Gerber Image,false,1
+.gtpl,Groovy,false,1
+.gts,Gerber Image,false,2
+.gts,Glimmer TS,true,2
+.gv,Graphviz (DOT),false,1
+.gvy,Groovy,false,1
+.gyp,Python,false,1
+.gypi,Python,false,1
+.h,C,false,3
+.h,C++,false,3
+.h,Objective-C,false,3
+.h++,C++,false,1
+.h.in,C,false,1
+.ha,Hare,true,1
+.hack,Hack,true,1
+.haml,Haml,true,1
+.haml.deface,Haml,false,1
+.handlebars,Handlebars,true,1
+.har,JSON,false,1
+.hats,ATS,false,1
+.hb,Harbour,true,1
+.hbs,Handlebars,false,1
+.hc,HolyC,true,1
+.hcl,HCL,true,1
+.heex,HTML+EEX,false,1
+.hexpat,ImHex Pattern Language,true,1
+.hh,C++,false,2
+.hh,Hack,false,2
+.hhi,Hack,false,1
+.hic,Clojure,false,1
+.hip,HIP,true,1
+.hlean,Lean,false,1
+.hlsl,HLSL,true,1
+.hlsli,HLSL,false,1
+.hocon,HOCON,true,1
+.hoon,hoon,true,1
+.hpp,C++,false,1
+.hqf,SQF,false,1
+.hql,HiveQL,false,1
+.hrl,Erlang,false,1
+.hs,Haskell,true,1
+.hs-boot,Haskell,false,1
+.hsc,Haskell,false,1
+.hta,HTML,false,1
+.htm,HTML,false,1
+.html,Ecmarkup,true,2
+.html,HTML,true,2
+.html.eex,HTML+EEX,true,1
+.html.hl,HTML,false,1
+.html.tmpl,Go Template,false,1
+.http,HTTP,true,1
+.hujson,JSON with Comments,false,1
+.hurl,Hurl,true,1
+.hx,Haxe,true,1
+.hxml,HXML,true,1
+.hxsl,Haxe,false,1
+.hxx,C++,false,1
+.hy,Hy,true,1
+.hzp,XML,false,1
+.i,Assembly,false,3
+.i,Motorola 68K Assembly,false,3
+.i,SWIG,true,3
+.i3,Modula-3,true,1
+.i7x,Inform 7,false,1
+.ical,iCalendar,false,1
+.ice,JSON,false,2
+.ice,Slice,true,2
+.iced,CoffeeScript,false,1
+.icl,Clean,true,1
+.icls,XML,false,1
+.ics,iCalendar,true,1
+.idc,C,false,1
+.idr,Idris,true,1
+.ifc,IFC,true,1
+.ig,Modula-3,false,1
+.ihlp,Stata,false,1
+.ijm,ImageJ Macro,true,1
+.ijs,J,true,1
+.ik,Ioke,true,1
+.il,IL Assembly,true,1
+.ily,LilyPond,false,1
+.imba,Imba,true,1
+.iml,XML,false,1
+.inc,Assembly,false,12
+.inc,BitBake,false,12
+.inc,C++,false,12
+.inc,HTML,false,12
+.inc,Motorola 68K Assembly,false,12
+.inc,NASL,false,12
+.inc,Pascal,false,12
+.inc,Pawn,false,12
+.inc,PHP,false,12
+.inc,POV-Ray SDL,false,12
+.inc,SourcePawn,false,12
+.inc,SQL,false,12
+.ini,INI,true,1
+.ink,Ink,true,1
+.inl,C++,false,1
+.ino,C++,false,1
+.ins,TeX,false,1
+.intr,Dylan,false,1
+.io,Io,true,1
+.iol,Jolie,false,1
+.ipf,IGOR Pro,true,1
+.ipp,C++,false,1
+.ipynb,Jupyter Notebook,true,1
+.irclog,IRC log,true,1
+.isl,Inno Setup,false,1
+.ispc,ISPC,true,1
+.iss,Inno Setup,true,1
+.iuml,PlantUML,false,1
+.ivy,XML,false,1
+.ixx,C++,false,1
+.j,Jasmin,true,3
+.j,JASS,true,3
+.j,Objective-J,true,3
+.j2,Jinja,false,1
+.jac,Jac,true,1
+.jade,Pug,true,1
+.jai,Jai,true,1
+.jake,JavaScript,false,1
+.janet,Janet,true,1
+.jav,Java,false,1
+.java,Java,true,1
+.javascript,JavaScript,false,1
+.jbuilder,Ruby,false,1
+.jcl,JCL,true,1
+.jelly,XML,false,1
+.jflex,JFlex,false,1
+.jinja,Jinja,true,1
+.jinja2,Jinja,false,1
+.jison,Jison,true,1
+.jisonlex,Jison Lex,true,1
+.jl,Julia,true,1
+.jq,jq,true,2
+.jq,JSONiq,true,2
+.js,JavaScript,true,1
+.js.erb,JavaScript+ERB,true,1
+.jsb,JavaScript,false,1
+.jscad,JavaScript,false,1
+.jsfl,JavaScript,false,1
+.jsh,Java,false,1
+.jslib,JavaScript,false,1
+.jsm,JavaScript,false,1
+.json,JSON,true,3
+.json,OASv2-json,true,3
+.json,OASv3-json,true,3
+.json.example,JSON,false,1
+.json5,JSON5,true,1
+.jsonc,JSON with Comments,true,1
+.jsonl,JSON,false,1
+.jsonld,JSONLD,true,1
+.jsonnet,Jsonnet,true,1
+.jsp,Java Server Pages,true,1
+.jspre,JavaScript,false,1
+.jsproj,XML,false,1
+.jss,JavaScript,false,1
+.jst,EJS,false,1
+.jsx,JavaScript,false,1
+.jte,Java Template Engine,true,1
+.just,Just,true,1
+.k,KCL,true,2
+.k,KFramework,true,2
+.kak,KakouneScript,true,1
+.kdl,KDL,true,1
+.kerml,KerML,true,1
+.kicad_mod,KiCad Layout,false,1
+.kicad_pcb,KiCad Layout,true,1
+.kicad_sch,KiCad Schematic,true,1
+.kicad_sym,KiCad Schematic,false,1
+.kicad_wks,KiCad Layout,false,1
+.kid,Genshi,true,1
+.kit,Kit,true,1
+.kk,Koka,true,1
+.kml,XML,false,1
+.kojo,Scala,false,1
+.kql,Kusto,false,1
+.krl,KRL,true,1
+.ks,KerboScript,true,2
+.ks,Kickstart,true,2
+.ksh,Shell,false,1
+.ksy,Kaitai Struct,true,1
+.kt,Kotlin,true,1
+.ktm,Kotlin,false,1
+.kts,Kotlin,false,1
+.kv,kvlang,true,1
+.l,Common Lisp,false,4
+.l,Lex,true,4
+.l,PicoLisp,true,4
+.l,Roff,false,4
+.lagda,Literate Agda,true,1
+.langium,Langium,true,1
+.lark,Lark,true,1
+.las,Lasso,false,1
+.lasso,Lasso,true,1
+.lasso8,Lasso,false,1
+.lasso9,Lasso,false,1
+.latte,Latte,true,1
+.launch,XML,false,1
+.lbx,TeX,false,1
+.ld,Linker Script,true,1
+.lds,Linker Script,false,1
+.lean,Lean,true,2
+.lean,Lean 4,true,2
+.leex,HTML+EEX,false,1
+.lektorproject,INI,false,1
+.leo,Leo,true,1
+.less,Less,true,1
+.lex,Lex,false,1
+.lfe,LFE,true,1
+.lgt,Logtalk,true,1
+.lhs,Literate Haskell,true,1
+.libsonnet,Jsonnet,false,1
+.lid,Dylan,false,1
+.lidr,Idris,false,1
+.ligo,LigoLANG,true,1
+.linq,C#,false,1
+.liq,Liquidsoap,true,1
+.liquid,Liquid,true,1
+.lisp,Common Lisp,true,2
+.lisp,NewLisp,false,2
+.litcoffee,Literate CoffeeScript,true,1
+.livecodescript,LiveCode Script,true,1
+.livemd,Markdown,false,1
+.lkml,LookML,true,1
+.ll,LLVM,true,1
+.lmi,Python,false,1
+.lobster,Lobster,true,1
+.logtalk,Logtalk,false,1
+.lol,LOLCODE,true,1
+.lookml,LookML,false,1
+.lp,Answer Set Programming,true,3
+.lp,Lambdapi,true,3
+.lp,Linear Programming,true,3
+.lpr,Pascal,false,1
+.ls,LiveScript,true,2
+.ls,LoomScript,true,2
+.lsf,lsFusion,true,2
+.lsf,Lumerical Script,true,2
+.lsl,LSL,true,1
+.lslp,LSL,false,1
+.lsp,Common Lisp,false,2
+.lsp,NewLisp,false,2
+.ltx,TeX,false,1
+.lua,Lua,true,1
+.luau,Luau,true,1
+.lvclass,LabVIEW,false,1
+.lvlib,LabVIEW,false,1
+.lvproj,LabVIEW,true,1
+.ly,LilyPond,true,1
+.m,Limbo,false,7
+.m,M,false,7
+.m,MATLAB,false,7
+.m,Mercury,true,7
+.m,MUF,false,7
+.m,Objective-C,true,7
+.m,Wolfram Language,false,7
+.m2,Macaulay2,true,1
+.m3,Modula-3,false,1
+.m3u,M3U,true,1
+.m3u8,M3U,false,1
+.m4,M4,true,2
+.m4,M4Sugar,true,2
+.ma,Wolfram Language,false,1
+.mak,Makefile,true,1
+.make,Makefile,false,1
+.makefile,Makefile,false,1
+.mako,Mako,true,1
+.man,Roff,false,2
+.man,Roff Manpage,false,2
+.mao,Mako,false,1
+.maple,Maple,true,1
+.markdown,Markdown,false,1
+.marko,Marko,true,1
+.mask,Mask,true,2
+.mask,Unity3D Asset,false,2
+.mat,Unity3D Asset,false,1
+.mata,Stata,false,1
+.matah,Stata,false,1
+.mathematica,Wolfram Language,true,1
+.matlab,MATLAB,true,1
+.mawk,Awk,false,1
+.maxhelp,Max,false,1
+.maxpat,Max,true,1
+.maxproj,Max,false,1
+.mbox,E-mail,false,1
+.mbt,MoonBit,true,1
+.mc,M4,false,3
+.mc,Monkey C,true,3
+.mc,Win32 Message File,true,3
+.mcfunction,mcfunction,true,1
+.mch,B (Formal Method),true,1
+.mcmeta,JSON,false,1
+.mcr,MAXScript,false,1
+.md,GCC Machine Description,true,2
+.md,Markdown,true,2
+.md2,Checksums,false,1
+.md4,Checksums,false,1
+.md5,Checksums,false,1
+.mdoc,Roff,false,2
+.mdoc,Roff Manpage,false,2
+.mdown,Markdown,false,1
+.mdpolicy,XML,false,1
+.mdwn,Markdown,false,1
+.mdx,MDX,true,1
+.me,Roff,false,1
+.mediawiki,Wikitext,true,1
+.mermaid,Mermaid,false,1
+.meta,Unity3D Asset,false,1
+.meta4,XML,false,1
+.metal,Metal,true,1
+.metta,MeTTa,true,1
+.mf,METAFONT,true,1
+.mg,Modula-3,false,1
+.mill,Scala,false,1
+.minid,MiniD,true,1
+.mint,Mint,true,1
+.mir,YAML,false,1
+.mirah,Mirah,false,1
+.mjml,XML,false,1
+.mjs,JavaScript,false,1
+.mk,Makefile,false,1
+.mkd,Markdown,false,1
+.mkdn,Markdown,false,1
+.mkdown,Markdown,false,1
+.mkfile,Makefile,false,1
+.mkii,TeX,false,1
+.mkiv,TeX,false,1
+.mkvi,TeX,false,1
+.ml,OCaml,true,2
+.ml,Standard ML,true,2
+.ml4,OCaml,false,1
+.mli,OCaml,false,1
+.mligo,CameLIGO,true,1
+.mlir,MLIR,true,1
+.mll,OCaml,false,1
+.mly,OCaml,false,1
+.mm,Objective-C++,true,2
+.mm,XML,false,2
+.mmd,Mermaid,true,1
+.mmk,Module Management System,false,1
+.mms,Module Management System,true,1
+.mo,Modelica,true,2
+.mo,Motoko,true,2
+.mod,AMPL,false,5
+.mod,Linux Kernel Module,true,5
+.mod,Modula-2,true,5
+.mod,NMODL,true,5
+.mod,XML,false,5
+.mojo,Mojo,true,2
+.mojo,XML,false,2
+.monkey,Monkey,true,1
+.monkey2,Monkey,false,1
+.moo,Mercury,false,2
+.moo,Moocode,true,2
+.moon,MoonScript,true,1
+.mount,INI,false,1
+.move,Move,true,1
+.mp,MetaPost,true,1
+.mpl,JetBrains MPS,false,2
+.mpl,Maple,false,2
+.mps,JetBrains MPS,true,2
+.mps,Mathematical Programming System,true,2
+.mq4,MQL4,true,1
+.mq5,MQL5,true,1
+.mqh,MQL4,false,2
+.mqh,MQL5,false,2
+.mrc,mIRC Script,true,1
+.ms,MAXScript,true,4
+.ms,MiniScript,true,4
+.ms,Roff,false,4
+.ms,Unix Assembly,false,4
+.msd,JetBrains MPS,false,1
+.msg,OMNeT++ MSG,true,2
+.msg,ROS Interface,true,2
+.mspec,Ruby,false,1
+.mss,CartoCSS,true,1
+.mt,Wolfram Language,false,1
+.mtl,Wavefront Material,true,1
+.mtml,MTML,true,1
+.mts,TypeScript,false,1
+.mu,mupad,true,1
+.mud,ZIL,false,1
+.muf,MUF,true,1
+.mumps,M,true,1
+.muse,Muse,true,1
+.mustache,Mustache,true,1
+.mxml,XML,false,1
+.mxt,Max,false,1
+.mysql,SQL,false,1
+.myt,Myghty,true,1
+.mzn,MiniZinc,true,1
+.n,Nemerle,true,2
+.n,Roff,false,2
+.nanorc,nanorc,true,1
+.nas,Assembly,false,2
+.nas,Nasal,true,2
+.nasl,NASL,true,1
+.nasm,Assembly,false,1
+.natvis,XML,false,1
+.nawk,Awk,false,1
+.nb,Text,false,2
+.nb,Wolfram Language,false,2
+.nbp,Wolfram Language,false,1
+.nc,nesC,true,1
+.ncl,Gerber Image,false,5
+.ncl,NCL,true,5
+.ncl,Nickel,true,5
+.ncl,Text,false,5
+.ncl,XML,false,5
+.ndproj,XML,false,1
+.ne,Nearley,true,1
+.nearley,Nearley,false,1
+.ned,OMNeT++ NED,true,1
+.neon,NEON,true,1
+.network,INI,false,1
+.nf,Nextflow,true,1
+.nginx,Nginx,true,1
+.nginxconf,Nginx,false,1
+.ni,Inform 7,true,1
+.nim,Nim,true,1
+.nim.cfg,Nim,false,1
+.nimble,Nim,false,1
+.nimrod,Nim,false,1
+.nims,Nim,false,1
+.ninja,Ninja,true,1
+.nit,Nit,true,1
+.nix,Nix,true,1
+.njk,Nunjucks,true,1
+.njs,JavaScript,false,1
+.nl,NewLisp,true,2
+.nl,NL,true,2
+.nlogo,NetLogo,true,1
+.no,Text,false,1
+.nomad,HCL,false,1
+.nproj,XML,false,1
+.nqp,Raku,false,1
+.nr,Noir,true,2
+.nr,Roff,false,2
+.nse,Lua,false,1
+.nsh,NSIS,false,1
+.nsi,NSIS,true,1
+.nss,NWScript,true,1
+.nu,Nu,true,2
+.nu,Nushell,true,2
+.numpy,NumPy,true,1
+.numpyw,NumPy,false,1
+.numsc,NumPy,false,1
+.nuspec,XML,false,1
+.nut,Squirrel,true,1
+.ny,Common Lisp,false,1
+.ob2,Oberon,true,1
+.obj,Wavefront Object,true,1
+.objdump,ObjDump,true,1
+.odd,XML,false,1
+.odin,Object Data Instance Notation,true,2
+.odin,Odin,true,2
+.ol,Jolie,true,1
+.omgrofl,Omgrofl,true,1
+.ooc,ooc,true,1
+.opa,Opa,true,1
+.opal,Opal,true,1
+.opencl,OpenCL,false,1
+.opy,OverPy,true,1
+.orc,Csound,true,1
+.org,Org,true,1
+.os,1C Enterprise,false,1
+.osm,XML,false,1
+.overpassql,OverpassQL,true,1
+.owl,Web Ontology Language,true,1
+.ox,Ox,true,1
+.oxh,Ox,false,1
+.oxo,Ox,false,1
+.oxygene,Oxygene,true,1
+.oz,Oz,true,1
+.p,Gnuplot,false,2
+.p,OpenEdge ABL,true,2
+.p4,P4,true,1
+.p6,Raku,false,1
+.p6l,Raku,false,1
+.p6m,Raku,false,1
+.p8,Lua,false,1
+.pac,JavaScript,false,1
+.pacscript,Shell,false,1
+.pact,Pact,true,1
+.pan,Pan,true,1
+.parrot,Parrot,true,1
+.pas,Pascal,true,1
+.pascal,Pascal,false,1
+.pasm,Parrot Assembly,true,1
+.pat,Max,false,1
+.patch,Diff,false,1
+.pb,PureBasic,true,1
+.pbi,PureBasic,false,1
+.pbt,PowerBuilder,true,2
+.pbt,Protocol Buffer Text Format,false,2
+.pbtxt,Protocol Buffer Text Format,false,1
+.pc,pkg-config,true,2
+.pc,Pro*C,true,2
+.pc.in,pkg-config,false,1
+.pck,PLSQL,false,1
+.pcss,PostCSS,true,1
+.pd,Pure Data,true,1
+.pd_lua,Lua,false,1
+.pddl,PDDL,true,1
+.pde,Processing,true,1
+.peggy,PEG.js,false,1
+.pegjs,PEG.js,true,1
+.pep,Pep8,true,1
+.per,Genero per,true,1
+.perl,Perl,false,1
+.pfa,PostScript,false,1
+.pgsql,PLpgSQL,true,1
+.ph,Perl,false,1
+.php,Hack,false,2
+.php,PHP,true,2
+.php3,PHP,false,1
+.php4,PHP,false,1
+.php5,PHP,false,1
+.phps,PHP,false,1
+.phpt,PHP,false,1
+.phtml,HTML+PHP,true,1
+.pic,Pic,true,1
+.pig,PigLatin,true,1
+.pike,Pike,true,1
+.pir,Parrot Internal Representation,true,1
+.pkb,PLSQL,false,1
+.pkg,DataFlex,true,1
+.pkgproj,XML,false,1
+.pkl,Pickle,true,2
+.pkl,Pkl,true,2
+.pks,PLSQL,false,1
+.pl,Perl,true,3
+.pl,Prolog,true,3
+.pl,Raku,false,3
+.pl1,PL/I,false,1
+.pl6,Raku,false,1
+.plantuml,PlantUML,false,1
+.plb,PLSQL,false,1
+.pli,PL/I,true,1
+.plist,OpenStep Property List,true,2
+.plist,XML Property List,true,2
+.plot,Gnuplot,false,1
+.pls,PLSQL,true,1
+.plsql,PLSQL,false,1
+.plt,Gnuplot,false,2
+.plt,Prolog,false,2
+.pluginspec,Ruby,false,2
+.pluginspec,XML,false,2
+.plx,Perl,false,1
+.pm,Perl,false,3
+.pm,Raku,false,3
+.pm,X PixMap,false,3
+.pm6,Raku,false,1
+.pml,Promela,true,1
+.pmod,Pike,false,1
+.po,Gettext Catalog,true,1
+.pod,Pod,true,2
+.pod,Pod 6,true,2
+.pod6,Pod 6,false,1
+.podsl,Common Lisp,false,1
+.podspec,Ruby,false,1
+.pogo,PogoScript,true,1
+.polar,Polar,true,1
+.pony,Pony,true,1
+.por,Portugol,true,1
+.postcss,PostCSS,false,1
+.pot,Gettext Catalog,false,1
+.pov,POV-Ray SDL,true,1
+.pp,Pascal,false,2
+.pp,Puppet,true,2
+.pprx,REXX,false,1
+.pq,Power Query,true,1
+.praat,Praat,true,1
+.prawn,Ruby,false,1
+.prc,PLSQL,false,2
+.prc,SQL,false,2
+.prefab,Unity3D Asset,false,1
+.prefs,INI,false,1
+.prg,xBase,true,1
+.pri,QMake,false,1
+.prisma,Prisma,true,1
+.pro,IDL,true,5
+.pro,INI,false,5
+.pro,Proguard,true,5
+.pro,Prolog,false,5
+.pro,QMake,true,5
+.proj,XML,false,1
+.prolog,Prolog,false,1
+.properties,INI,false,2
+.properties,Java Properties,true,2
+.props,XML,false,1
+.proto,Protocol Buffer,true,1
+.prw,xBase,false,1
+.ps,PostScript,true,1
+.ps1,PowerShell,true,1
+.ps1xml,XML,false,1
+.psc,Papyrus,true,1
+.psc1,XML,false,1
+.psd1,PowerShell,false,1
+.psgi,Perl,false,1
+.psm1,PowerShell,false,1
+.pt,XML,false,1
+.pub,Public Key,false,1
+.pubxml,XML,false,1
+.pug,Pug,false,1
+.puml,PlantUML,true,1
+.purs,PureScript,true,1
+.pwn,Pawn,true,1
+.pxd,Cython,false,1
+.pxi,Cython,false,1
+.py,Python,true,1
+.py3,Python,false,1
+.pyde,Python,false,1
+.pyi,Python,false,1
+.pyp,Python,false,1
+.pyt,Python,false,1
+.pytb,Python traceback,true,1
+.pyw,Python,false,1
+.pyx,Cython,true,1
+.q,HiveQL,true,2
+.q,q,true,2
+.qasm,OpenQASM,true,1
+.qbs,QML,false,1
+.qc,QuakeC,true,1
+.qhelp,XML,false,1
+.ql,CodeQL,true,1
+.qll,CodeQL,false,1
+.qmd,RMarkdown,true,1
+.qml,QML,true,1
+.qnt,Quint,true,1
+.qs,Q#,true,2
+.qs,Qt Script,true,2
+.r,R,true,3
+.r,Rebol,false,3
+.r,Rez,true,3
+.r2,Rebol,false,1
+.r3,Rebol,false,1
+.rabl,Ruby,false,1
+.rake,Ruby,false,1
+.raku,Raku,false,1
+.rakumod,Raku,false,1
+.raml,RAML,true,1
+.rascript,RAScript,true,1
+.raw,Raw token data,true,1
+.razor,HTML+Razor,false,1
+.rb,Ruby,true,1
+.rbbas,REALbasic,true,1
+.rbfrm,REALbasic,false,1
+.rbi,Ruby,false,1
+.rbmnu,REALbasic,false,1
+.rbres,REALbasic,false,1
+.rbs,RBS,true,1
+.rbtbar,REALbasic,false,1
+.rbuild,Ruby,false,1
+.rbuistate,REALbasic,false,1
+.rbw,Ruby,false,1
+.rbx,Ruby,false,1
+.rbxmx,XML,false,1
+.rbxs,Lua,false,1
+.rchit,GLSL,false,1
+.rd,R,false,1
+.rdf,XML,false,1
+.rdoc,RDoc,true,1
+.re,C++,false,2
+.re,Reason,true,2
+.reb,Rebol,true,1
+.rebol,Rebol,false,1
+.red,Red,true,1
+.reds,Red,false,2
+.reds,Redscript,true,2
+.reek,YAML,false,1
+.reg,Windows Registry Entries,true,1
+.regex,Regular Expression,false,1
+.regexp,Regular Expression,true,1
+.rego,Open Policy Agent,true,1
+.rei,Reason,false,1
+.religo,ReasonLIGO,true,1
+.res,ReScript,true,2
+.res,XML,false,2
+.resi,ReScript,false,1
+.resource,RobotFramework,false,1
+.rest,reStructuredText,false,1
+.rest.txt,reStructuredText,false,1
+.resx,XML,false,1
+.rex,REXX,false,1
+.rexx,REXX,true,1
+.rg,Rouge,true,1
+.rhai,Rhai,true,1
+.rhistory,R,false,1
+.rhtml,HTML+ERB,false,1
+.ring,Ring,true,1
+.riot,Riot,true,1
+.rkt,Racket,true,1
+.rktd,Racket,false,1
+.rktl,Racket,false,1
+.rl,Ragel,true,1
+.rmd,RMarkdown,false,1
+.rmiss,GLSL,false,1
+.rnh,RUNOFF,true,1
+.rno,Roff,false,2
+.rno,RUNOFF,false,2
+.rnw,Sweave,true,1
+.robot,RobotFramework,true,1
+.roc,Roc,true,1
+.rockspec,Lua,false,1
+.roff,Roff,true,1
+.ron,RON,true,1
+.ronn,Markdown,false,1
+.rpgle,RPGLE,true,1
+.rpy,Python,false,2
+.rpy,Ren'Py,true,2
+.rq,SPARQL,false,1
+.rs,RenderScript,true,3
+.rs,Rust,true,3
+.rs,XML,false,3
+.rs.in,Rust,false,1
+.rsc,Rascal,true,2
+.rsc,RouterOS Script,true,2
+.rsh,RenderScript,false,1
+.rss,XML,false,1
+.rst,reStructuredText,true,1
+.rst.txt,reStructuredText,false,1
+.rsx,R,false,1
+.rtf,Rich Text Format,true,1
+.ru,Ruby,false,1
+.ruby,Ruby,false,1
+.rviz,YAML,false,1
+.s,ARM Assembly,true,4
+.s,Assembly,false,4
+.s,Motorola 68K Assembly,false,4
+.s,Unix Assembly,true,4
+.sage,Sage,true,1
+.sagews,Sage,false,1
+.sail,Sail,true,1
+.sarif,JSON,false,1
+.sas,SAS,true,1
+.sass,Sass,true,1
+.sats,ATS,false,1
+.sbatch,Shell,false,1
+.sbt,Scala,false,1
+.sc,Scala,false,2
+.sc,SuperCollider,true,2
+.scad,OpenSCAD,true,1
+.scala,Scala,true,1
+.scaml,Scaml,true,1
+.scd,Markdown,false,2
+.scd,SuperCollider,false,2
+.sce,Scilab,false,1
+.scenic,Scenic,true,1
+.sch,Eagle,true,4
+.sch,KiCad Schematic,false,4
+.sch,Scheme,false,4
+.sch,XML,false,4
+.sci,Scilab,true,1
+.scm,Scheme,true,2
+.scm,Tree-sitter Query,true,2
+.sco,Csound Score,true,1
+.scpt,AppleScript,false,1
+.scrbl,Racket,false,1
+.scss,SCSS,true,1
+.scxml,XML,false,1
+.sd,Vespa Schema Definition,true,1
+.sdc,Tcl,false,1
+.sed,sed,true,1
+.self,Self,true,1
+.service,INI,false,1
+.sexp,Common Lisp,false,1
+.sfd,Spline Font Database,true,1
+.sfproj,XML,false,1
+.sfv,Simple File Verification,true,1
+.sh,Shell,true,1
+.sh-session,ShellSession,true,1
+.sh.in,Shell,false,1
+.sha1,Checksums,false,1
+.sha2,Checksums,false,1
+.sha224,Checksums,false,1
+.sha256,Checksums,false,1
+.sha256sum,Checksums,false,1
+.sha3,Checksums,false,1
+.sha384,Checksums,false,1
+.sha512,Checksums,false,1
+.shader,GLSL,false,2
+.shader,ShaderLab,true,2
+.shen,Shen,true,1
+.shproj,XML,false,1
+.sieve,Sieve,true,1
+.sig,Standard ML,false,1
+.sip,Quartus Simulation IP,true,2
+.sip,SIP,true,2
+.sj,Objective-J,false,1
+.sjs,JavaScript,false,1
+.sk,Skip,true,2
+.sk,Skript,true,2
+.sl,Slash,true,1
+.slang,Slang,true,1
+.sld,Scheme,false,1
+.slim,Slim,true,1
+.slint,Slint,true,1
+.sln,Microsoft Visual Studio Solution,true,1
+.slnlaunch,JSON,false,1
+.slnx,XML,false,1
+.sls,Salt,true,2
+.sls,Scheme,false,2
+.slurm,Shell,false,1
+.sma,Pawn,false,1
+.smali,Smali,true,1
+.smithy,Smithy,true,1
+.smk,Snakemake,true,1
+.sml,Standard ML,false,1
+.smt,SMT,false,1
+.smt2,SMT,true,1
+.snakefile,Snakemake,false,1
+.snap,Jest Snapshot,true,1
+.snip,Vim Snippet,true,1
+.snippet,Vim Snippet,false,1
+.snippets,Vim Snippet,false,1
+.socket,INI,false,1
+.sol,Gerber Image,false,2
+.sol,Solidity,true,2
+.soy,Closure Templates,true,1
+.sp,SourcePawn,true,1
+.sparql,SPARQL,true,1
+.spc,PLSQL,false,1
+.spec,Python,false,3
+.spec,RPM Spec,true,3
+.spec,Ruby,false,3
+.spin,Propeller Spin,true,1
+.sps,Scheme,false,1
+.sqf,SQF,true,1
+.sql,PLpgSQL,false,5
+.sql,PLSQL,false,5
+.sql,SQL,true,5
+.sql,SQLPL,true,5
+.sql,TSQL,true,5
+.sqlrpgle,RPGLE,false,1
+.sra,PowerBuilder,false,1
+.srdf,XML,false,1
+.srt,SRecode Template,true,2
+.srt,SubRip Text,true,2
+.sru,PowerBuilder,false,1
+.srv,ROS Interface,false,1
+.srw,PowerBuilder,false,1
+.ss,Scheme,false,2
+.ss,Silverstripe Templates,true,2
+.ssjs,JavaScript,false,1
+.sss,SugarSS,true,1
+.st,Smalltalk,true,2
+.st,StringTemplate,true,2
+.stTheme,XML Property List,false,1
+.stan,Stan,true,1
+.star,STAR,true,2
+.star,Starlark,false,2
+.step,STEP,true,1
+.sthlp,Stata,false,1
+.stl,STL,true,1
+.ston,STON,true,1
+.story,Gherkin,false,1
+.storyboard,XML,false,1
+.stp,STEP,false,1
+.sty,TeX,false,1
+.styl,Stylus,true,1
+.sublime-build,JSON with Comments,false,1
+.sublime-color-scheme,JSON with Comments,false,1
+.sublime-commands,JSON with Comments,false,1
+.sublime-completions,JSON with Comments,false,1
+.sublime-keymap,JSON with Comments,false,1
+.sublime-macro,JSON with Comments,false,1
+.sublime-menu,JSON with Comments,false,1
+.sublime-mousemap,JSON with Comments,false,1
+.sublime-project,JSON with Comments,false,1
+.sublime-settings,JSON with Comments,false,1
+.sublime-snippet,XML,false,1
+.sublime-syntax,YAML,false,1
+.sublime-theme,JSON with Comments,false,1
+.sublime-workspace,JSON with Comments,false,1
+.sublime_metrics,JSON with Comments,false,1
+.sublime_session,JSON with Comments,false,1
+.surql,SurrealQL,true,1
+.sv,SystemVerilog,true,1
+.svelte,Svelte,true,1
+.svg,SVG,true,1
+.svh,SystemVerilog,false,1
+.svx,mdsvex,true,2
+.svx,Survex data,true,2
+.sw,Sway,true,2
+.sw,XML,false,2
+.swg,SWIG,false,1
+.swift,Swift,true,1
+.swig,SWIG,false,1
+.syntax,YAML,false,1
+.sysml,SysML,true,1
+.t,Perl,false,4
+.t,Raku,false,4
+.t,Terra,true,4
+.t,Turing,true,4
+.tab,SQL,false,1
+.tac,Python,false,1
+.tact,JSON,false,2
+.tact,Tact,true,2
+.tag,Java Server Pages,false,1
+.talon,Talon,true,1
+.tape,Tape,true,1
+.target,INI,false,1
+.targets,XML,false,1
+.tcc,C++,false,1
+.tcl,Tcl,true,1
+.tcl.in,Tcl,false,1
+.tcsh,Tcsh,true,1
+.td,LLVM TableGen,true,1
+.te,SELinux Policy,true,1
+.tea,Tea,true,1
+.templ,templ,true,1
+.tesc,GLSL,false,1
+.tese,GLSL,false,1
+.tex,TeX,true,1
+.texi,Texinfo,false,1
+.texinfo,Texinfo,true,1
+.textile,Textile,true,1
+.textproto,Protocol Buffer Text Format,true,1
+.tf,HCL,false,1
+.tfstate,JSON,false,1
+.tfstate.backup,JSON,false,1
+.tftpl,Terraform Template,true,1
+.tfvars,HCL,false,1
+.thor,Ruby,false,1
+.thrift,Thrift,true,1
+.thy,Isabelle,true,1
+.timer,INI,false,1
+.tl,Teal,true,2
+.tl,Type Language,true,2
+.tla,TLA,true,1
+.tlv,TL-Verilog,true,1
+.tm,Tcl,false,1
+.tmCommand,XML Property List,false,1
+.tmLanguage,XML Property List,false,1
+.tmPreferences,XML Property List,false,1
+.tmSnippet,XML Property List,false,1
+.tmTheme,XML Property List,false,1
+.tmac,Roff,false,1
+.tmdl,TMDL,true,1
+.tml,XML,false,1
+.tmpl,Go Template,false,1
+.tmux,Shell,false,1
+.toc,TeX,false,2
+.toc,World of Warcraft Addon Data,true,2
+.tofu,HCL,false,1
+.toit,Toit,true,1
+.tolk,Tolk,true,1
+.toml,TOML,true,1
+.toml.example,TOML,false,1
+.tool,Shell,false,1
+.topojson,JSON,false,1
+.tpb,PLSQL,false,1
+.tpl,Go Template,false,2
+.tpl,Smarty,true,2
+.tpp,C++,false,1
+.tps,PLSQL,false,1
+.tres,Godot Resource,false,1
+.trg,PLSQL,false,1
+.trigger,Apex,false,2
+.trigger,Shell,false,2
+.ts,TypeScript,true,2
+.ts,XML,false,2
+.tscn,Godot Resource,false,1
+.tsconfig.json,JSON with Comments,false,1
+.tsp,TSPLIB data,true,2
+.tsp,TypeSpec,true,2
+.tsrx,TSRX,true,1
+.tst,GAP,false,2
+.tst,Scilab,false,2
+.tsv,TSV,true,1
+.tsx,TSX,true,2
+.tsx,XML,false,2
+.ttl,Turtle,true,1
+.tu,Turing,false,1
+.twig,Twig,true,1
+.txi,Texinfo,false,1
+.txl,TXL,true,1
+.txt,Adblock Filter List,true,3
+.txt,Text,true,3
+.txt,Vim Help File,true,3
+.txtpb,Protocol Buffer Text Format,false,1
+.txx,C++,false,1
+.typ,Typst,true,2
+.typ,XML,false,2
+.ua,Uiua,true,1
+.uc,ucode,true,2
+.uc,UnrealScript,true,2
+.udf,SQL,false,1
+.udo,Csound,false,1
+.ui,XML,false,1
+.unity,Unity3D Asset,false,1
+.uno,Uno,true,1
+.upc,Unified Parallel C,true,1
+.uplc,Untyped Plutus Core,true,1
+.ur,UrWeb,true,1
+.urdf,XML,false,1
+.url,INI,false,1
+.urs,UrWeb,false,1
+.ux,XML,false,1
+.v,Rocq Prover,true,3
+.v,V,true,3
+.v,Verilog,true,3
+.vala,Vala,true,1
+.vapi,Vala,false,1
+.vark,Gosu,false,1
+.vb,Visual Basic .NET,true,1
+.vba,VBA,false,2
+.vba,Vim script,false,2
+.vbhtml,Visual Basic .NET,false,1
+.vbproj,XML,false,1
+.vbs,VBScript,true,1
+.vcf,TSV,false,2
+.vcf,vCard,true,2
+.vcl,VCL,true,1
+.vcxproj,XML,false,1
+.vdf,Valve Data Format,true,1
+.veo,Verilog,false,1
+.verse,Verse,true,1
+.vert,GLSL,false,1
+.veryl,Veryl,true,1
+.vh,SystemVerilog,false,1
+.vhd,VHDL,false,1
+.vhdl,VHDL,true,1
+.vhf,VHDL,false,1
+.vhi,VHDL,false,1
+.vho,VHDL,false,1
+.vhost,ApacheConf,false,2
+.vhost,Nginx,false,2
+.vhs,VHDL,false,1
+.vht,VHDL,false,1
+.vhw,VHDL,false,1
+.vim,Vim script,true,2
+.vim,Vim9 Script,true,2
+.vim9,Vim9 Script,false,1
+.vimrc,Vim script,false,1
+.viw,SQL,false,1
+.vmb,Vim script,false,1
+.vmf,Valve Data Format,false,1
+.volt,Volt,true,1
+.vpy,Python,false,1
+.vrx,GLSL,false,1
+.vs,GLSL,false,1
+.vsh,GLSL,false,1
+.vshader,GLSL,false,1
+.vsixmanifest,XML,false,1
+.vssettings,XML,false,1
+.vstemplate,XML,false,1
+.vtl,Velocity Template Language,true,1
+.vto,Vento,true,1
+.vtt,WebVTT,true,1
+.vue,Vue,true,1
+.vw,PLSQL,false,1
+.vxml,XML,false,1
+.vy,Vyper,true,1
+.w,CWeb,true,2
+.w,OpenEdge ABL,false,2
+.wast,WebAssembly,true,1
+.wat,WebAssembly,false,1
+.watchr,Ruby,false,1
+.wdl,WDL,true,1
+.webapp,JSON,false,1
+.webidl,WebIDL,true,1
+.webmanifest,JSON,false,1
+.weechatlog,IRC log,false,1
+.wesl,WESL,true,1
+.wgsl,WGSL,true,1
+.whiley,Whiley,true,1
+.wiki,Wikitext,false,1
+.wikitext,Wikitext,false,1
+.wisp,wisp,true,1
+.wit,WebAssembly Interface Type,true,1
+.wixproj,XML,false,1
+.wl,Wolfram Language,false,1
+.wlk,Wollok,true,1
+.wls,Wolfram Language,false,1
+.wlt,Unity3D Asset,false,2
+.wlt,Wolfram Language,false,2
+.wlua,Lua,false,1
+.workbook,Markdown,false,1
+.workflow,HCL,false,2
+.workflow,XML,false,2
+.wren,Wren,true,1
+.ws,Witcher Script,true,1
+.wsb,XML,false,1
+.wsdl,XML,false,1
+.wsf,XML,false,1
+.wsgi,Python,false,1
+.wxi,XML,false,1
+.wxl,XML,false,1
+.wxs,XML,false,1
+.x,DirectX 3D File,true,4
+.x,Linker Script,false,4
+.x,Logos,false,4
+.x,RPC,true,4
+.x10,X10,true,1
+.x3d,XML,false,1
+.x68,Motorola 68K Assembly,false,1
+.xacro,XML,false,1
+.xaml,XML,false,1
+.xbm,X BitMap,true,1
+.xc,XC,true,1
+.xdc,Tcl,false,1
+.xht,HTML,false,1
+.xhtml,HTML,false,1
+.xi,Logos,false,1
+.xib,XML,false,1
+.xlf,XML,false,1
+.xliff,XML,false,1
+.xm,Logos,true,1
+.xmi,XML,false,1
+.xml,XML,true,1
+.xml.dist,XML,false,1
+.xmp,XML,false,1
+.xojo_code,Xojo,true,1
+.xojo_menu,Xojo,false,1
+.xojo_report,Xojo,false,1
+.xojo_script,Xojo,false,1
+.xojo_toolbar,Xojo,false,1
+.xojo_window,Xojo,false,1
+.xpl,XProc,true,1
+.xpm,X PixMap,true,1
+.xproc,XProc,false,1
+.xproj,XML,false,1
+.xpy,Python,false,1
+.xq,XQuery,false,1
+.xql,XQuery,false,1
+.xqm,XQuery,false,1
+.xquery,XQuery,true,1
+.xqy,XQuery,false,1
+.xrl,Erlang,false,1
+.xs,XS,true,1
+.xsd,XML,false,1
+.xsh,Xonsh,true,1
+.xsjs,JavaScript,false,1
+.xsjslib,JavaScript,false,1
+.xsl,XSLT,false,1
+.xslt,XSLT,true,1
+.xsp-config,XPages,true,1
+.xsp.metadata,XPages,false,1
+.xspec,XML,false,1
+.xtend,Xtend,true,1
+.xul,XML,false,1
+.xzap,ZAP,false,1
+.y,Yacc,true,1
+.yacc,Yacc,false,1
+.yaml,MiniYAML,true,4
+.yaml,OASv2-yaml,true,4
+.yaml,OASv3-yaml,true,4
+.yaml,YAML,false,4
+.yaml-tmlanguage,YAML,false,1
+.yaml.sed,YAML,false,1
+.yang,YANG,true,1
+.yap,Prolog,false,1
+.yar,YARA,true,1
+.yara,YARA,false,1
+.yasnippet,YASnippet,true,1
+.yml,MiniYAML,false,4
+.yml,OASv2-yaml,false,4
+.yml,OASv3-yaml,false,4
+.yml,YAML,true,4
+.yml.mysql,YAML,false,1
+.yrl,Erlang,false,1
+.yul,Yul,true,1
+.yy,JSON,false,2
+.yy,Yacc,false,2
+.yyp,JSON,false,1
+.z3,SMT,false,1
+.zap,ZAP,true,1
+.zcml,XML,false,1
+.zed,SpiceDB Schema,true,1
+.zeek,Zeek,true,1
+.zep,Zephir,true,1
+.zig,Zig,true,1
+.zig.zon,Zig,false,1
+.zil,ZIL,true,1
+.zimpl,Zimpl,true,1
+.zmodel,Zmodel,true,1
+.zmpl,Zimpl,false,1
+.zone,DNS Zone,true,1
+.zpl,Zimpl,false,1
+.zs,ZenScript,true,1
+.zsh,Shell,false,1
+.zsh-theme,Shell,false,1

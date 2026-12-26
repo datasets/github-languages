@@ -1,0 +1,10 @@
+extension,language_count,languages
+.inc,12,Assembly; BitBake; C++; HTML; Motorola 68K Assembly; NASL; Pascal; Pawn; PHP; POV-Ray SDL; SourcePawn; SQL
+.bas,7,B4X; BASIC; BBC BASIC; FreeBASIC; QuickBASIC; VBA; Visual Basic 6.0
+.m,7,Limbo; M; MATLAB; Mercury; MUF; Objective-C; Wolfram Language
+.cls,6,Apex; ObjectScript; OpenEdge ABL; TeX; VBA; Visual Basic 6.0
+.fcgi,6,Lua; Perl; PHP; Python; Ruby; Shell
+.mod,5,AMPL; Linux Kernel Module; Modula-2; NMODL; XML
+.ncl,5,Gerber Image; NCL; Nickel; Text; XML
+.pro,5,IDL; INI; Proguard; Prolog; QMake
+.sql,5,PLpgSQL; PLSQL; SQL; SQLPL; TSQL
