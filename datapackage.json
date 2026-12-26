@@ -294,7 +294,7 @@
     {
       "name": "most-shared-extensions",
       "title": "The file extension .inc is shared by 12 languages, more than any other",
-      "description": "File extensions that GitHub lists under 5 or more languages, as of December 2026. .inc can be Assembly, BitBake and C++, among others; next come .bas and .m, with 7. In all, 181 of 1,520 extensions belong to more than one language, so the extension alone does not say which it is.",
+      "description": "File extensions that GitHub lists under 5 or more languages, as of December 2026. .inc can be Assembly, BitBake and C++, among others; next come .bas and .m, with 7. In all, 181 of 1,520 extensions belong to more than one language, so for those the extension alone does not say which it is.",
       "resourceName": "most-shared-extensions",
       "specType": "plot",
       "spec": {

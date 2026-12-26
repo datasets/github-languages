@@ -142,7 +142,7 @@ pkg.description = `One in ${inWords} of the file extensions GitHub knows belongs
 const second = shared.find((s) => s.language_count < top)?.language_count, runnersUp = shared.filter((s) => s.language_count === second).map((s) => s.extension);
 const [v1, v2] = pkg.views;
 v1.title = leaders.length > 1 ? `The extensions ${list(leaders)} are each shared by ${top} languages, more than any other` : `The file extension ${leaders[0]} is shared by ${top} languages, more than any other`;
-v1.description = `File extensions that GitHub lists under ${cut} or more languages, as of ${month}. ${leaders[0]} can be ${list(shared[0].languages.split("; ").slice(0, 3))}, among others${second && runnersUp.length < 5 ? `; next ${runnersUp.length > 1 ? "come" : "comes"} ${list(runnersUp)}, with ${second}` : ""}. In all, ${shared.length} of ${users.size.toLocaleString("en-US")} extensions belong to more than one language, so the extension alone does not say which it is.`;
+v1.description = `File extensions that GitHub lists under ${cut} or more languages, as of ${month}. ${leaders[0]} can be ${list(shared[0].languages.split("; ").slice(0, 3))}, among others${second && runnersUp.length < 5 ? `; next ${runnersUp.length > 1 ? "come" : "comes"} ${list(runnersUp)}, with ${second}` : ""}. In all, ${shared.length} of ${users.size.toLocaleString("en-US")} extensions belong to more than one language, so for those the extension alone does not say which it is.`;
 v1.spec.height = 24 * bars.length + 80;
 v1.spec.x.domain = [0, Math.ceil(top * 1.12)];
 
